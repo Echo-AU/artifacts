@@ -1,1 +1,821 @@
-<mxfile host="65bd71144e"><diagram id="c-fe-1" name="1 - konceptuelt sekvens"><mxGraphModel dx="1496" dy="1229" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="c2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value='&lt;font style="font-size: 32px;"&gt;Konceptuelt sekvensdiagram – Client CPU (FE)&lt;/font&gt;' vertex="1"><mxGeometry height="50" width="1400" x="40" y="20" as="geometry"/></mxCell><mxCell id="c41" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"curved":0,"rounded":0};participant=umlActor;fillColor=#f8cecc;strokeColor=#b85450;' value="" vertex="1"><mxGeometry height="1397" width="20" x="110" y="330" as="geometry"/></mxCell><mxCell id="c42" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;b&gt;Peer&lt;/b&gt;" vertex="1"><mxGeometry height="30" width="120" x="60" y="296" as="geometry"/></mxCell><mxCell id="c43" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=40;' value=": Client" vertex="1"><mxGeometry height="1427" width="150" x="365" y="300" as="geometry"/></mxCell><mxCell id="c44" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=40;' value=": Server" vertex="1"><mxGeometry height="1427" width="150" x="825" y="300" as="geometry"/></mxCell><mxCell id="c45" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="1305" width="10" x="435" y="386" as="geometry"/></mxCell><mxCell id="c46" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="1129" width="10" x="895" y="509" as="geometry"/></mxCell><mxCell id="c3" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value='Trykker på "Opret opgave"'><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="400" as="sourcePoint"/><mxPoint x="435" y="400" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c4" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="Åbn dialog med oprettelsesformular" vertex="1"><mxGeometry height="22" width="223" x="454" y="434" as="geometry"/></mxCell><mxCell id="c5" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="Henter TaskCategories (GET /task-categories)"><mxGeometry relative="1" as="geometry"><mxPoint x="445" y="523" as="sourcePoint"/><mxPoint x="895" y="523" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c6" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 401"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="612" as="sourcePoint"/><mxPoint x="445" y="612" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c7" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="Vis fejl i formularen (kategorier kunne ikke hentes)" vertex="1"><mxGeometry height="22" width="333" x="454" y="646" as="geometry"/></mxCell><mxCell id="c8" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="118" width="555" x="390" y="552" as="geometry"/></mxCell><mxCell id="c9" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Bruger er ikke logget ind]" vertex="1"><mxGeometry height="20" width="180" x="394" y="573" as="geometry"/></mxCell><mxCell id="c10" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 200 + liste af TaskCategories"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="696" as="sourcePoint"/><mxPoint x="445" y="696" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c11" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;opt&lt;/b&gt;" vertex="1"><mxGeometry height="271" width="579" x="378" y="463" as="geometry"/></mxCell><mxCell id="c12" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Kategorier er ikke hentet endnu (første gang dialogen åbnes)]" vertex="1"><mxGeometry height="20" width="394" x="382" y="484" as="geometry"/></mxCell><mxCell id="c13" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="Vis formular" vertex="1"><mxGeometry height="22" width="89" x="454" y="749" as="geometry"/></mxCell><mxCell id="c14" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Udfylder titel, beskrivelse, lokation, dato, tidsrum,&lt;br&gt;kategori, max deltagere og belønning pr. deltager (DKK)"><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="808" as="sourcePoint"/><mxPoint x="435" y="808" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c15" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value='Trykker på "Opret opgave"'><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="870" as="sourcePoint"/><mxPoint x="435" y="870" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c16" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="Validér felter (alle felter påkrævet, belønning mellem 10 og 50.000 DKK)" vertex="1"><mxGeometry height="22" width="455" x="454" y="904" as="geometry"/></mxCell><mxCell id="c17" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="Vis fejl ved feltet – ingen forespørgsel sendes" vertex="1"><mxGeometry height="22" width="302" x="454" y="982" as="geometry"/></mxCell><mxCell id="c18" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="73" width="470" x="390" y="933" as="geometry"/></mxCell><mxCell id="c19" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Et felt mangler eller er ugyldigt]" vertex="1"><mxGeometry height="20" width="229" x="394" y="954" as="geometry"/></mxCell><mxCell id="c20" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="Sender oprettelsesforespørgsel (POST /tasks/peer)"><mxGeometry relative="1" as="geometry"><mxPoint x="445" y="1032" as="sourcePoint"/><mxPoint x="895" y="1032" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c21" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 401"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="1121" as="sourcePoint"/><mxPoint x="445" y="1121" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c22" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="84" width="555" x="390" y="1061" as="geometry"/></mxCell><mxCell id="c23" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Bruger er ikke logget ind]" vertex="1"><mxGeometry height="20" width="180" x="394" y="1082" as="geometry"/></mxCell><mxCell id="c24" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 403"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="1215" as="sourcePoint"/><mxPoint x="445" y="1215" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c25" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="84" width="555" x="390" y="1155" as="geometry"/></mxCell><mxCell id="c26" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Bruger er ikke Peer]" vertex="1"><mxGeometry height="20" width="144" x="394" y="1176" as="geometry"/></mxCell><mxCell id="c27" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 400"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="1309" as="sourcePoint"/><mxPoint x="445" y="1309" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c28" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="84" width="555" x="390" y="1249" as="geometry"/></mxCell><mxCell id="c29" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Request body fejler validering]" vertex="1"><mxGeometry height="20" width="211" x="394" y="1270" as="geometry"/></mxCell><mxCell id="c30" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 400"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="1403" as="sourcePoint"/><mxPoint x="445" y="1403" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c31" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="84" width="555" x="390" y="1343" as="geometry"/></mxCell><mxCell id="c32" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Kategori findes ikke]" vertex="1"><mxGeometry height="20" width="150" x="394" y="1364" as="geometry"/></mxCell><mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 201 + Id (Location: /tasks/{id})"><mxGeometry relative="1" as="geometry"><mxPoint x="895" y="1453" as="sourcePoint"/><mxPoint x="445" y="1453" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c34" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="Vis fejlbesked i formularen (tekst efter status: 401, 403, 400)" vertex="1"><mxGeometry height="22" width="400" x="454" y="1531" as="geometry"/></mxCell><mxCell id="c35" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="73" width="470" x="390" y="1482" as="geometry"/></mxCell><mxCell id="c36" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Svaret er en fejl (401, 403 eller 400)]" vertex="1"><mxGeometry height="20" width="260" x="394" y="1503" as="geometry"/></mxCell><mxCell id="c37" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value='Luk dialog og genindlæs "Mine opgaver"' vertex="1"><mxGeometry height="22" width="247" x="454" y="1570" as="geometry"/></mxCell><mxCell id="c38" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1"><mxGeometry height="50" width="555" x="390" y="1599" as="geometry"/></mxCell><mxCell id="c39" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;" value="Hent egne Tasks (GET /tasks/mine) – se sd US-4b.2" vertex="1"><mxGeometry height="38" width="495" x="444" y="1605" as="geometry"/></mxCell><mxCell id="c40" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value='Vis toast "Opgaven er oprettet som kladde" (øverst til højre, forsvinder efter 5 sek.) og opdateret liste (ny Task er "Kladde")' vertex="1"><mxGeometry height="22" width="790" x="454" y="1666" as="geometry"/></mxCell><mxCell id="c47" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b&gt;sd US-4b.1:&lt;/b&gt; Opret PeerTask" vertex="1"><mxGeometry height="1503" width="1075" x="0" y="244" as="geometry"/></mxCell><mxCell id="c48" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value='&lt;font style="font-size: 16px;"&gt;[PRE]: Systemet er startet, Peer er logget ind og har navigeret til "Mine opgaver"&lt;/font&gt;' vertex="1"><mxGeometry height="36" width="1400" x="10" y="196" as="geometry"/></mxCell></root></mxGraphModel></diagram><diagram id="fe-create-p2" name="2 - klasser"><mxGraphModel dx="960" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="c2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=330;height=20;align=left;" value="&lt;b&gt;cd US-4b.1-C: &lt;/b&gt;Opret PeerTask" vertex="1"><mxGeometry height="350" width="1550" x="20" y="40" as="geometry"/></mxCell><mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;PostedTasksComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="40" y="85" as="geometry"/></mxCell><mxCell id="c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskFormDialogComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="295" y="85" as="geometry"/></mxCell><mxCell id="c5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;DialogComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="550" y="85" as="geometry"/></mxCell><mxCell id="c6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ButtonComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="805" y="85" as="geometry"/></mxCell><mxCell id="c7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;AlertComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="1060" y="85" as="geometry"/></mxCell><mxCell id="c8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TextInputComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="40" y="165" as="geometry"/></mxCell><mxCell id="c9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TextAreaComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="295" y="165" as="geometry"/></mxCell><mxCell id="c10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;SelectComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="550" y="165" as="geometry"/></mxCell><mxCell id="c11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;CounterStepperComponent&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="805" y="165" as="geometry"/></mxCell><mxCell id="c12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;ApiService&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TasksApiService&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="40" y="245" as="geometry"/></mxCell><mxCell id="c13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;ApiService&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskCategoriesApiService&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="295" y="245" as="geometry"/></mxCell><mxCell id="c14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;Interceptor&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;authInterceptor&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="550" y="245" as="geometry"/></mxCell><mxCell id="c15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;SessionService&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="805" y="245" as="geometry"/></mxCell><mxCell id="c16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ToastService&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="1060" y="245" as="geometry"/></mxCell><mxCell id="c17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;Function&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;taskErrorMessage&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="1315" y="245" as="geometry"/></mxCell><mxCell id="c18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;DTO&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;CreatePeerTaskRequest&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="40" y="325" as="geometry"/></mxCell><mxCell id="c19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;DTO&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;CreatePeerTaskResponse&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="295" y="325" as="geometry"/></mxCell><mxCell id="c20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;DTO&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskCategoryResponse&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="550" y="325" as="geometry"/></mxCell><mxCell id="c21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;LabelValue&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="805" y="325" as="geometry"/></mxCell><mxCell id="c22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value='&lt;span style="font-weight: normal;"&gt;&lt;i&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;FieldErrors&lt;/div&gt;' vertex="1"><mxGeometry height="50" width="235" x="1060" y="325" as="geometry"/></mxCell><mxCell id="c23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;" value='Samme dialog som i US-4a: input kind = PEER giver belønning i DKK (10–50.000, MIN/MAX_REWARD_AMOUNT) og kalder createPeerTask() med currency "DKK". Kategorier hentes første gang dialogen åbnes (igen ved næste åbning, hvis hentningen fejlede).' vertex="1"><mxGeometry height="64" width="1550" x="20" y="410" as="geometry"/></mxCell></root></mxGraphModel></diagram><diagram id="fe-create-p3" name="3 - sekvens m. klasser"><mxGraphModel dx="1496" dy="1229" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="c41" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"curved":0,"rounded":0};participant=umlActor;fillColor=#f8cecc;strokeColor=#b85450;' value="" vertex="1"><mxGeometry height="1613" width="20" x="110" y="215" as="geometry"/></mxCell><mxCell id="c42" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;b&gt;Peer&lt;/b&gt;" vertex="1"><mxGeometry height="30" width="120" x="60" y="181" as="geometry"/></mxCell><mxCell id="c43" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=50;' value="&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;br&gt;: PostedTasksComponent" vertex="1"><mxGeometry height="1643" width="220" x="290" y="185" as="geometry"/></mxCell><mxCell id="c44" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=50;' value="&amp;lt;&amp;lt;View&amp;gt;&amp;gt;&lt;br&gt;: TaskFormDialogComponent" vertex="1"><mxGeometry height="1643" width="240" x="580" y="185" as="geometry"/></mxCell><mxCell id="c45" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=50;' value="&amp;lt;&amp;lt;ApiService&amp;gt;&amp;gt;&lt;br&gt;: TaskCategoriesApiService" vertex="1"><mxGeometry height="1643" width="240" x="900" y="185" as="geometry"/></mxCell><mxCell id="c46" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=50;' value="&amp;lt;&amp;lt;ApiService&amp;gt;&amp;gt;&lt;br&gt;: TasksApiService" vertex="1"><mxGeometry height="1643" width="220" x="1230" y="185" as="geometry"/></mxCell><mxCell id="c47" parent="1" style='shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={"edgeStyle":"elbowEdgeStyle","elbow":"vertical","curved":0,"rounded":0};fontSize=11;size=62;fillColor=#e1d5e7;strokeColor=#9673a6;' value="&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;br&gt;: Server&lt;br&gt;(Echo API)" vertex="1"><mxGeometry height="1643" width="200" x="1600" y="185" as="geometry"/></mxCell><mxCell id="c48" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="1476" width="10" x="395" y="316" as="geometry"/></mxCell><mxCell id="c49" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="1250" width="10" x="695" y="395" as="geometry"/></mxCell><mxCell id="c50" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="336" width="10" x="1015" y="518" as="geometry"/></mxCell><mxCell id="c51" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="1176" width="10" x="1695" y="563" as="geometry"/></mxCell><mxCell id="c52" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1"><mxGeometry height="336" width="10" x="1335" y="1230" as="geometry"/></mxCell><mxCell id="c2" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value='Trykker på "Opret opgave"'><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="330" as="sourcePoint"/><mxPoint x="395" y="330" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c3" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="createDialogOpen.set(true)" vertex="1"><mxGeometry height="22" width="174" x="414" y="364" as="geometry"/></mxCell><mxCell id="c4" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="[(open)] = true  ([kind] = PEER)"><mxGeometry relative="1" as="geometry"><mxPoint x="405" y="409" as="sourcePoint"/><mxPoint x="695" y="409" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c5" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="effect(): nulstiller formularen (task() er null =&amp;gt; opret)" vertex="1"><mxGeometry height="22" width="363" x="714" y="443" as="geometry"/></mxCell><mxCell id="c6" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="getCategories()"><mxGeometry relative="1" as="geometry"><mxPoint x="705" y="532" as="sourcePoint"/><mxPoint x="1015" y="532" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c7" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="GET /task-categories (+ Bearer-token via authInterceptor)"><mxGeometry relative="1" as="geometry"><mxPoint x="1025" y="577" as="sourcePoint"/><mxPoint x="1695" y="577" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c8" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="401 Unauthorized"><mxGeometry relative="1" as="geometry"><mxPoint x="1695" y="666" as="sourcePoint"/><mxPoint x="1025" y="666" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c9" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="error"><mxGeometry relative="1" as="geometry"><mxPoint x="1015" y="711" as="sourcePoint"/><mxPoint x="705" y="711" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c10" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="categoriesLoaded = false; formError.set(taskErrorMessage(error))" vertex="1"><mxGeometry height="22" width="406" x="714" y="745" as="geometry"/></mxCell><mxCell id="c11" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="163" width="1095" x="650" y="606" as="geometry"/></mxCell><mxCell id="c12" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Svaret er en fejl (fx 401)]" vertex="1"><mxGeometry height="20" width="186" x="654" y="627" as="geometry"/></mxCell><mxCell id="c13" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="200 List&amp;lt;TaskCategoryResponse&amp;gt;"><mxGeometry relative="1" as="geometry"><mxPoint x="1695" y="795" as="sourcePoint"/><mxPoint x="1025" y="795" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c14" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Observable&amp;lt;TaskCategoryResponse[]&amp;gt;"><mxGeometry relative="1" as="geometry"><mxPoint x="1015" y="840" as="sourcePoint"/><mxPoint x="705" y="840" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c15" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="categories.set(map til { value: id, name })" vertex="1"><mxGeometry height="22" width="278" x="714" y="874" as="geometry"/></mxCell><mxCell id="c16" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;opt&lt;/b&gt;" vertex="1"><mxGeometry height="440" width="1119" x="638" y="472" as="geometry"/></mxCell><mxCell id="c17" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[!categoriesLoaded (første gang dialogen åbnes)]" vertex="1"><mxGeometry height="20" width="308" x="642" y="493" as="geometry"/></mxCell><mxCell id="c18" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value='Vis formular ("Belønning pr. deltager" i DKK med hjælpetekst: samlet beløb = belønning × max deltagere reserveres ved publicering)' vertex="1"><mxGeometry height="22" width="809" x="714" y="927" as="geometry"/></mxCell><mxCell id="c19" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Udfylder titel, beskrivelse, lokation, dato,&lt;br&gt;tidsrum, belønning (DKK), kategori, max deltagere"><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="986" as="sourcePoint"/><mxPoint x="695" y="986" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c20" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value='Trykker på "Opret opgave" (submit)'><mxGeometry relative="1" as="geometry"><mxPoint x="125" y="1048" as="sourcePoint"/><mxPoint x="695" y="1048" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c21" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="validate() =&amp;gt; FieldErrors (belønning mellem MIN_REWARD_AMOUNT 10 og MAX_REWARD_AMOUNT 50.000)" vertex="1"><mxGeometry height="22" width="583" x="714" y="1082" as="geometry"/></mxCell><mxCell id="c22" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="errors.set(errors) =&amp;gt; Vis fejl ved feltet; return (ingen forespørgsel)" vertex="1"><mxGeometry height="22" width="443" x="714" y="1160" as="geometry"/></mxCell><mxCell id="c23" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="73" width="560" x="650" y="1111" as="geometry"/></mxCell><mxCell id="c24" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Et felt mangler eller er ugyldigt]" vertex="1"><mxGeometry height="20" width="229" x="654" y="1132" as="geometry"/></mxCell><mxCell id="c25" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="pending.set(true); content = { title.trim(), ..., timeSlot = formatTimeSlot(date, timeSlot) }" vertex="1"><mxGeometry height="22" width="583" x="714" y="1199" as="geometry"/></mxCell><mxCell id="c26" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="createPeerTask({ ...content, rewardAmount, currency: 'DKK' })"><mxGeometry relative="1" as="geometry"><mxPoint x="705" y="1244" as="sourcePoint"/><mxPoint x="1335" y="1244" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c27" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="POST /tasks/peer (CreatePeerTaskRequest)"><mxGeometry relative="1" as="geometry"><mxPoint x="1345" y="1289" as="sourcePoint"/><mxPoint x="1695" y="1289" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c28" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="401 / 403 / 400"><mxGeometry relative="1" as="geometry"><mxPoint x="1695" y="1378" as="sourcePoint"/><mxPoint x="1345" y="1378" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c29" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="error"><mxGeometry relative="1" as="geometry"><mxPoint x="1335" y="1423" as="sourcePoint"/><mxPoint x="705" y="1423" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c30" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value='pending.set(false); formError.set(taskErrorMessage(error, "Kunne ikke oprette opgaven. Prøv igen."))' vertex="1"><mxGeometry height="22" width="626" x="714" y="1457" as="geometry"/></mxCell><mxCell id="c31" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1"><mxGeometry height="163" width="1095" x="650" y="1318" as="geometry"/></mxCell><mxCell id="c32" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="[Svaret er en fejl (401, 403 eller 400)]" vertex="1"><mxGeometry height="20" width="260" x="654" y="1339" as="geometry"/></mxCell><mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="201 Created (CreatePeerTaskResponse { id })"><mxGeometry relative="1" as="geometry"><mxPoint x="1695" y="1507" as="sourcePoint"/><mxPoint x="1345" y="1507" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Observable&amp;lt;CreatePeerTaskResponse&amp;gt;"><mxGeometry relative="1" as="geometry"><mxPoint x="1335" y="1552" as="sourcePoint"/><mxPoint x="705" y="1552" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c35" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="pending.set(false); open.set(false)" vertex="1"><mxGeometry height="22" width="229" x="714" y="1586" as="geometry"/></mxCell><mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="saved.emit() =&amp;gt; onTaskSaved()"><mxGeometry relative="1" as="geometry"><mxPoint x="695" y="1631" as="sourcePoint"/><mxPoint x="405" y="1631" as="targetPoint"/></mxGeometry></mxCell><mxCell id="c37" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value="createDialogOpen.set(false); toast.success(...); loadTasks()" vertex="1"><mxGeometry height="22" width="382" x="414" y="1665" as="geometry"/></mxCell><mxCell id="c38" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1"><mxGeometry height="50" width="1395" x="350" y="1700" as="geometry"/></mxCell><mxCell id="c39" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;" value="loadTasks(): getMyTasks() =&amp;gt; GET /tasks/mine =&amp;gt; toTask(...) – se sd US-4b.2, Trin 1" vertex="1"><mxGeometry height="38" width="1335" x="404" y="1706" as="geometry"/></mxCell><mxCell id="c40" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=11;labelBackgroundColor=default;" value='myTasks.set(tasks) + toast "Opgaven er oprettet som kladde..." =&amp;gt; TaskCardComponent for hver Task (ny Task er "Kladde")' vertex="1"><mxGeometry height="22" width="741" x="414" y="1767" as="geometry"/></mxCell><mxCell id="c53" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value='&lt;font style="font-size: 32px;"&gt;Sekvensdiagram m. klasser (Client CPU)&lt;/font&gt;' vertex="1"><mxGeometry height="50" width="1200" x="40" y="20" as="geometry"/></mxCell><mxCell id="c54" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value='&lt;font style="font-size: 16px;"&gt;[PRE]: Systemet er startet, Peer er logget ind og har navigeret til "Mine opgaver" (PostedTasksComponent)&lt;/font&gt;' vertex="1"><mxGeometry height="36" width="1600" x="40" y="78" as="geometry"/></mxCell><mxCell id="c55" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b&gt;sd US-4b.1:&lt;/b&gt; Opret PeerTask" vertex="1"><mxGeometry height="1718" width="1850" x="40" y="140" as="geometry"/></mxCell><mxCell id="c56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;" value="Bemærk: Server er en ekstern deltager her (se BE-diagrammerne). Samme komponenter som US-4a; kun kind = PEER (belønning i DKK, createPeerTask) adskiller sig. authInterceptor vises ikke som egen lifeline." vertex="1"><mxGeometry height="56" width="900" x="40" y="1888" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="65bd71144e">
+    <diagram id="c-fe-1" name="1 - konceptuelt sekvens">
+        <mxGraphModel dx="1027" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;Konceptuelt sekvensdiagram – Client CPU (FE)&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="50" width="1400" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]:&lt;/b&gt; Systemet er startet, Peer er logget ind og har navigeret til &quot;Mine opgaver&quot;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="1400" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+                    <mxGeometry height="1570" width="20" x="110" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;b&gt;Organization&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="30" width="120" x="60" y="182" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=40;" value=": Client" vertex="1">
+                    <mxGeometry height="1600" width="150" x="365" y="186" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=40;fillColor=#f8cecc;strokeColor=#b85450;" value=": Server" vertex="1">
+                    <mxGeometry height="1600" width="150" x="698" y="186" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=40;fillColor=#f8cecc;strokeColor=#b85450;" value=": Database" vertex="1">
+                    <mxGeometry height="1600" width="150" x="998" y="186" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-6" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="1484" width="10" x="435" y="272" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-7" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="1331" width="10" x="768" y="386" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-8" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="870" width="10" x="1068" y="566" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Trykker på &quot;Opret opgave&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="119.5" y="272" as="sourcePoint"/>
+                        <mxPoint x="435" y="272" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="Henter TaskCategories (GET /task-categories)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="386" as="sourcePoint"/>
+                        <mxPoint x="768" y="386" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-11" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 401">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="506" as="sourcePoint"/>
+                        <mxPoint x="445" y="506" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-12" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="100" width="410" x="390" y="446" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="Henter TaskCategories">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="778" y="566" as="sourcePoint"/>
+                        <mxPoint x="1068" y="566" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-14" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér liste af TaskCategories">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1068" y="596" as="sourcePoint"/>
+                        <mxPoint x="778" y="596" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 200 + liste af TaskCategories">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="615" as="sourcePoint"/>
+                        <mxPoint x="445" y="615" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-16" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;opt&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="340" width="742" x="378" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-17" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Udfylder titel, beskrivelse, lokation, dato, tidsrum,&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;kategori, max deltagere og belønning pr. deltager (DKK)&lt;/span&gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="119.5" y="706" as="sourcePoint"/>
+                        <mxPoint x="435" y="706" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Trykker på &quot;Opret opgave&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="119.5" y="735" as="sourcePoint"/>
+                        <mxPoint x="435" y="735" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-19" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="84" width="410" x="390" y="796" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-20" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Sender oprettelsesforespørgsel (POST /tasks/peer)&lt;/span&gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="915" as="sourcePoint"/>
+                        <mxPoint x="768" y="915" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 401">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="1026" as="sourcePoint"/>
+                        <mxPoint x="445" y="1026" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-22" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="71" width="410" x="390" y="965" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 403">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="1103" as="sourcePoint"/>
+                        <mxPoint x="445" y="1103" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-24" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="71" width="410" x="390" y="1046" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 400">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="1235" as="sourcePoint"/>
+                        <mxPoint x="445" y="1235" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-26" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="71" width="410" x="390" y="1176" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="Tjek at kategori findes">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="778" y="1264.5000000000002" as="sourcePoint"/>
+                        <mxPoint x="1068" y="1264.5000000000002" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-28" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Kategori findes / findes ikke">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1068" y="1296" as="sourcePoint"/>
+                        <mxPoint x="778" y="1296" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 400">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="1376" as="sourcePoint"/>
+                        <mxPoint x="445" y="1376" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-30" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="71" width="410" x="390" y="1316" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Gem Task + PeerTask atomisk (status DRAFT)&lt;/span&gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="778" y="1406" as="sourcePoint"/>
+                        <mxPoint x="1068" y="1406" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Gemt">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1068" y="1436" as="sourcePoint"/>
+                        <mxPoint x="778" y="1436" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-33" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Returnér 201 + Id (Location: /tasks/{id})">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="768" y="1456" as="sourcePoint"/>
+                        <mxPoint x="445" y="1456" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-34" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="410" x="390" y="1476" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-35" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30);&quot;&gt;sd US-4b.1:&lt;/b&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt; Opret PeerTask&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="1662" width="1190" y="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-36" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="286"/>
+                            <mxPoint x="465" y="301"/>
+                        </Array>
+                        <mxPoint x="445" y="286.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="301" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-37" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Åbn dialog med oprettelsesformular&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="91" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[Kategorier er ikke hentet endnu (første gang dialogen åbnes)]&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="340" x="380" y="347" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-39" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="797.5" y="406"/>
+                            <mxPoint x="797.5" y="421"/>
+                        </Array>
+                        <mxPoint x="777.5" y="406.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="777.5" y="421" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-40" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Kontrollér login&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="40" y="3" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;[Bruger er ikke logget ind]&lt;/b&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="160" x="392" y="467" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-42" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="516"/>
+                            <mxPoint x="465" y="531"/>
+                        </Array>
+                        <mxPoint x="445" y="516.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="531" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-43" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Vis fejl i formularen (kategorier kunne ikke hentes)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="124" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-44" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="635.81"/>
+                            <mxPoint x="465" y="650.81"/>
+                        </Array>
+                        <mxPoint x="445" y="636.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="650.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-45" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Vis formular&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="34" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-46" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="755.81"/>
+                            <mxPoint x="465" y="770.81"/>
+                        </Array>
+                        <mxPoint x="445" y="756.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="770.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-47" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Validér felter (alle felter påkrævet, belønning mellem 10 og 50.000 DKK)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="179" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;[Et felt mangler eller er ugyldigt]&lt;/b&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="180" x="392" y="817" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-49" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="846.4099999999999"/>
+                            <mxPoint x="465" y="861.4099999999999"/>
+                        </Array>
+                        <mxPoint x="445" y="846.6000000000004" as="sourcePoint"/>
+                        <mxPoint x="445" y="861.4099999999999" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-50" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Vis fejl ved feltet – ingen forespørgsel sendes&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="115" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-51" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="798" y="935.81"/>
+                            <mxPoint x="798" y="950.81"/>
+                        </Array>
+                        <mxPoint x="778" y="936.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="778" y="950.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-52" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Kontrollér login og Peer-rolle&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="75" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;[Bruger er ikke logget ind]&lt;/b&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="150" x="392" y="986" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;fontStyle=1" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;[Bruger er ikke Organization]&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="160" x="392" y="1067" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-55" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="797.5" y="1136"/>
+                            <mxPoint x="797.5" y="1151"/>
+                        </Array>
+                        <mxPoint x="777.5" y="1136.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="777.5" y="1151" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-56" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-55" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;Validér titel, beskrivelse, lokation, tidsrum, max&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;deltagere,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;beløb (10–50.000) og valuta&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="5" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;fontStyle=1" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;[Request body fejler validering]&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="170" x="392" y="1197" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;fontStyle=1" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;[Kategori findes ikke]&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="120" x="392" y="1337" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-59" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="1535.81"/>
+                            <mxPoint x="465" y="1550.81"/>
+                        </Array>
+                        <mxPoint x="445" y="1536.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="1550.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-60" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Vis fejlbesked i formularen (tekst efter status: 401, 403, 400)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="150" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;fontStyle=0" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; text-align: left; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;[Svaret er en fejl (401, 403 eller 400)]&lt;/b&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="20" width="198" x="392" y="1497" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-62" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="1585.81"/>
+                            <mxPoint x="465" y="1600.81"/>
+                        </Array>
+                        <mxPoint x="445" y="1586.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="1600.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-63" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;Luk dialog og genindlæs &quot;Mine opgaver&quot;&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="101" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-64" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="1734.81"/>
+                            <mxPoint x="465" y="1749.81"/>
+                        </Array>
+                        <mxPoint x="445" y="1735.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="445" y="1749.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-65" connectable="0" parent="_3_ZIk5kpL_SUy071LBU-64" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;Vis toast &quot;Opgaven er oprettet som kladde&quot;&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;(øverst til højre, forsvinder efter 5 sek.) og opdateret&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;liste (ny Task har status &quot;Kladde&quot;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="4" y="5" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-66" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="71" width="350" x="740" y="1646" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; white-space: nowrap;&quot;&gt;Hent egne Tasks (GET /tasks/mine) – se sd US-4a.2&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="265" x="778" y="1666.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-68" edge="1" parent="1" source="_3_ZIk5kpL_SUy071LBU-66" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.006;exitY=0.857;exitDx=0;exitDy=0;exitPerimeter=0;" target="_3_ZIk5kpL_SUy071LBU-6" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Returnér 200 + liste af Tasks&lt;/span&gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="853" y="1746" as="sourcePoint"/>
+                        <mxPoint x="530" y="1746" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="_3_ZIk5kpL_SUy071LBU-69" edge="1" parent="1" source="_3_ZIk5kpL_SUy071LBU-6" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0.001;entryY=0.118;entryDx=0;entryDy=0;entryPerimeter=0;" target="_3_ZIk5kpL_SUy071LBU-66" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Anmod om egne Tasks (GET /tasks/mine)&lt;/span&gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="445" y="1636" as="sourcePoint"/>
+                        <mxPoint x="768" y="1636" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="fe-create-p2" name="2 - klasser">
+        <mxGraphModel dx="970" dy="745" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=330;height=20;align=left;" value="&lt;b&gt;cd US-4b.1-C: &lt;/b&gt;Opret PeerTask" vertex="1">
+                    <mxGeometry height="280" width="540" x="20" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;PostedTasksComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="40" y="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskFormDialogComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="295" y="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;DialogComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="40" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;&lt;/i&gt;&lt;/span&gt;&lt;i style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-weight: 400;&quot;&gt;Component&lt;/i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ButtonComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="295" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;&lt;/i&gt;&lt;/span&gt;&lt;i style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-weight: 400;&quot;&gt;Component&lt;/i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;AlertComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="550" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;&lt;/i&gt;&lt;/span&gt;&lt;i style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-weight: 400;&quot;&gt;Component&lt;/i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TextInputComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="40" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;&lt;/i&gt;&lt;/span&gt;&lt;i style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-weight: 400;&quot;&gt;Component&lt;/i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TextAreaComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="295" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;&lt;/i&gt;&lt;/span&gt;&lt;i style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-weight: 400;&quot;&gt;Component&lt;/i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;SelectComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="550" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;&lt;/i&gt;&lt;/span&gt;&lt;i style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-weight: 400;&quot;&gt;Component&lt;/i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;CounterStepperComponent&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="805" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TasksApiService&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="40" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskCategoriesApiService&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="295" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interceptor&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;authInterceptor&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="40" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;SessionService&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="40" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ToastService&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="295" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Function&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;taskErrorMessage&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="805" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;LabelValue&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="300" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;FieldErrors&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="235" x="555" y="600" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="fe-create-p3" name="3 - sekvens m. klasser">
+        <mxGraphModel dx="803" dy="616" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c41" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+                    <mxGeometry height="1385" width="20" x="180" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;b&gt;Peer&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="30" width="120" x="130" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=50;" value="&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;br&gt;: PostedTasksComponent" vertex="1">
+                    <mxGeometry height="1415" width="220" x="290" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=50;" value="&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;br&gt;: TaskFormDialogComponent" vertex="1">
+                    <mxGeometry height="1415" width="240" x="580" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="c45" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=50;" value="&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;br&gt;: TaskCategoriesApiService" vertex="1">
+                    <mxGeometry height="1415" width="240" x="900" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="c46" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=50;" value="&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;br&gt;: TasksApiService" vertex="1">
+                    <mxGeometry height="1415" width="220" x="1230" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="c47" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=62;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;br&gt;: Server&lt;br&gt;(Echo API)" vertex="1">
+                    <mxGeometry height="1415" width="200" x="1600" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="c48" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="1300" width="10" x="395" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="c49" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="1051" width="10" x="695" y="349" as="geometry"/>
+                </mxCell>
+                <mxCell id="c50" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="220" width="10" x="1015" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="c51" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="780" width="10" x="1695" y="540" as="geometry"/>
+                </mxCell>
+                <mxCell id="c52" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+                    <mxGeometry height="200" width="10" x="1335" y="1140" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Trykker på &quot;Opret opgave&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="189.5" y="280" as="sourcePoint"/>
+                        <mxPoint x="395" y="280" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c4" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="[(open)] = true  ([kind] = PEER)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="405" y="349" as="sourcePoint"/>
+                        <mxPoint x="695" y="349" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c6" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="getCategories()">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="705" y="520" as="sourcePoint"/>
+                        <mxPoint x="1015" y="520" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c7" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="GET /task-categories (+ Bearer-token via authInterceptor)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1025" y="540" as="sourcePoint"/>
+                        <mxPoint x="1695" y="540" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c8" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="401 Unauthorized">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1695" y="600" as="sourcePoint"/>
+                        <mxPoint x="1025" y="600" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c9" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="error">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1015" y="620" as="sourcePoint"/>
+                        <mxPoint x="705" y="620" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c11" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="111" width="1095" x="650" y="569" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="200 List&amp;lt;TaskCategoryResponse&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1695" y="720" as="sourcePoint"/>
+                        <mxPoint x="1025" y="720" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c14" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Observable&amp;lt;TaskCategoryResponse[]&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1015" y="740" as="sourcePoint"/>
+                        <mxPoint x="705" y="740" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c16" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;opt&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="378" width="1119" x="638" y="472" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" edge="1" parent="1" source="c41" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Udfylder titel, beskrivelse, lokation, dato,&lt;br&gt;tidsrum, belønning (DKK), kategori, max deltagere">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="125" y="880" as="sourcePoint"/>
+                        <mxPoint x="695" y="880" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c20" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=open;endSize=6;endFill=0;fontSize=11;labelBackgroundColor=default;" value="Trykker på &quot;Opret opgave&quot; (submit)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="189.5" y="910" as="sourcePoint"/>
+                        <mxPoint x="695" y="910" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c23" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="65" width="430" x="650" y="1005" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="createPeerTask({ ...content, rewardAmount, currency: &#39;DKK&#39; })">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="705" y="1140" as="sourcePoint"/>
+                        <mxPoint x="1335" y="1140" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c27" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="POST /tasks/peer (CreatePeerTaskRequest)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1345" y="1160" as="sourcePoint"/>
+                        <mxPoint x="1695" y="1160" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c28" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="401 / 403 / 400">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1695" y="1210" as="sourcePoint"/>
+                        <mxPoint x="1345" y="1210" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c29" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="error">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1335" y="1230" as="sourcePoint"/>
+                        <mxPoint x="705" y="1230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c31" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ext&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="110" width="1095" x="650" y="1180" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="201 Created (CreatePeerTaskResponse { id })">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1695" y="1320" as="sourcePoint"/>
+                        <mxPoint x="1345" y="1320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c34" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;" value="Observable&amp;lt;CreatePeerTaskResponse&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1335" y="1339" as="sourcePoint"/>
+                        <mxPoint x="705" y="1339" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c36" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;" value="saved.emit() =&amp;gt; onTaskSaved()">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="695" y="1400" as="sourcePoint"/>
+                        <mxPoint x="405" y="1400" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c38" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="1110" x="650" y="1480" as="geometry"/>
+                </mxCell>
+                <mxCell id="c53" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;Sekvensdiagram m. klasser (Client CPU)&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="50" width="1200" x="160" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="c54" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]:&lt;/b&gt; Systemet er startet, Peer er logget ind og har navigeret til &quot;Mine opgaver&quot; (PostedTasksComponent)&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="1600" x="160" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c55" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b&gt;sd US-4b.1-C:&lt;/b&gt; Opret PeerTask" vertex="1">
+                    <mxGeometry height="1460" width="1680" x="160" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-1" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="425" y="300"/>
+                            <mxPoint x="425" y="315"/>
+                        </Array>
+                        <mxPoint x="405" y="300.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="405" y="315" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-2" connectable="0" parent="VZSFlZUszDctDtnFNCBF-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;createDialogOpen.set(true)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="70" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-3" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="370"/>
+                            <mxPoint x="725" y="385"/>
+                        </Array>
+                        <mxPoint x="705" y="370.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="385" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-4" connectable="0" parent="VZSFlZUszDctDtnFNCBF-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;effect(): nulstiller formularen (task() er null =&amp;gt; opret)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="129" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[!categoriesLoaded(første gang dialogen åbnes)]&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="280" x="688" y="472" as="geometry"/>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[Svaret er en fejl (fx 401)]&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="140" x="700" y="569" as="geometry"/>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-7" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="640"/>
+                            <mxPoint x="725" y="655"/>
+                        </Array>
+                        <mxPoint x="705" y="640.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="655" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-8" connectable="0" parent="VZSFlZUszDctDtnFNCBF-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;categoriesLoaded = false; formError.set(taskErrorMessage(error))&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="162" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-9" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="760"/>
+                            <mxPoint x="725" y="775"/>
+                        </Array>
+                        <mxPoint x="705" y="760.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="775" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-10" connectable="0" parent="VZSFlZUszDctDtnFNCBF-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;categories.set(map til { value: id, name })&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="102" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-11" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="800"/>
+                            <mxPoint x="725" y="815"/>
+                        </Array>
+                        <mxPoint x="705" y="800.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="815" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-12" connectable="0" parent="VZSFlZUszDctDtnFNCBF-11" style="edgeLabel;html=1;align=left;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;Vis formular (&quot;Belønning pr. deltager&quot; i DKK med&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;hjælpetekst: samlet beløb = belønning × max deltagere&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;reserveres ved publicering)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="3" y="14" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-13" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="930"/>
+                            <mxPoint x="725" y="945"/>
+                        </Array>
+                        <mxPoint x="705" y="930.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="945" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-14" connectable="0" parent="VZSFlZUszDctDtnFNCBF-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;validate() =&amp;gt; FieldErrors (belønning mellem MIN_REWARD_AMOUNT 10 og MAX_REWARD_AMOUNT 50.000)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="278" y="2" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[Et felt mangler eller er ugyldigt]&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="184" x="700" y="1005" as="geometry"/>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-16" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="1039.81"/>
+                            <mxPoint x="725" y="1054.81"/>
+                        </Array>
+                        <mxPoint x="705" y="1040.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="1054.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-17" connectable="0" parent="VZSFlZUszDctDtnFNCBF-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;errors.set(errors) =&amp;gt; Vis fejl ved feltet; return (ingen forespørgsel)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="163" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-18" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="1090"/>
+                            <mxPoint x="725" y="1105"/>
+                        </Array>
+                        <mxPoint x="705" y="1090.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="1105" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-19" connectable="0" parent="VZSFlZUszDctDtnFNCBF-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;pending.set(true); content = { title.trim(), ..., timeSlot = formatTimeSlot(date, timeSlot) }&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="213" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[Svaret er en fejl (401, 403 eller 400)]&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="200" x="700" y="1180" as="geometry"/>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-21" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="1250"/>
+                            <mxPoint x="725" y="1265"/>
+                        </Array>
+                        <mxPoint x="705" y="1250.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="1265" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-22" connectable="0" parent="VZSFlZUszDctDtnFNCBF-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;pending.set(false); formError.set(taskErrorMessage(error, &quot;Kunne ikke oprette opgaven. Prøv igen.&quot;))&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="250" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-23" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="725" y="1360"/>
+                            <mxPoint x="725" y="1375"/>
+                        </Array>
+                        <mxPoint x="705" y="1360.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="705" y="1375" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-24" connectable="0" parent="VZSFlZUszDctDtnFNCBF-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;pending.set(false); open.set(false)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="87" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-25" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="425" y="1430"/>
+                            <mxPoint x="425" y="1445"/>
+                        </Array>
+                        <mxPoint x="405" y="1430.1900000000005" as="sourcePoint"/>
+                        <mxPoint x="405" y="1445" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-26" connectable="0" parent="VZSFlZUszDctDtnFNCBF-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;createDialogOpen.set(false); toast.success(...); loadTasks()&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="147" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-27" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="425" y="1559.81"/>
+                            <mxPoint x="425" y="1574.81"/>
+                        </Array>
+                        <mxPoint x="405" y="1560.0000000000005" as="sourcePoint"/>
+                        <mxPoint x="405" y="1574.81" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-28" connectable="0" parent="VZSFlZUszDctDtnFNCBF-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;myTasks.set(tasks) + toast &quot;Opgaven er oprettet som kladde...&quot; =&amp;gt; TaskCardComponent for hver Task (ny Task er &quot;Kladde&quot;)&lt;/span&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.0706" as="geometry">
+                        <mxPoint x="302" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="VZSFlZUszDctDtnFNCBF-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&lt;b&gt;loadTasks(): getMyTasks() =&amp;gt; GET /tasks/mine =&amp;gt; toTask(...) - se sd US-4b.2-C, Request 1&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="20" width="480" x="790" y="1495" as="geometry"/>
+                </mxCell>
+                <mxCell id="hL4Oh2g2BNmmd1MqNSBq-1" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0;entryY=0.396;entryDx=0;entryDy=0;entryPerimeter=0;" value="getMyTasks()">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="405" y="1490.15" as="sourcePoint"/>
+                        <mxPoint x="650" y="1489.8000000000002" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hL4Oh2g2BNmmd1MqNSBq-3" edge="1" parent="1" source="c38" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.001;exitY=0.984;exitDx=0;exitDy=0;exitPerimeter=0;" value="Observable&amp;lt;TaskResponse[]&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1200" y="1540" as="sourcePoint"/>
+                        <mxPoint x="405" y="1529.2" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
