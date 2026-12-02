@@ -1,0 +1,359 @@
+<mxfile host="65bd71144e">
+    <diagram id="td-be" name="Backend">
+        <mxGraphModel dx="2237" dy="1674" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-1" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;i&gt;&amp;lt;&amp;lt;Framework&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IResend&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="76" width="550" x="90.49777777777763" y="104.49555555555662" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-2" parent="rnF52sBIiKYHdj1hQk4r-1" style="text;strokeColor=default;fillColor=default;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ EmailSendAsync(email: EmailMessage, ct): Task&amp;lt;ResendResponse&amp;lt;Guid&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="26" width="550" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-3" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;ResendEmailSender&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="110" width="536" x="97.49777777777763" y="286.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-4" parent="rnF52sBIiKYHdj1hQk4r-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="- resend: IResend" vertex="1">
+                    <mxGeometry height="26" width="536" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-5" parent="rnF52sBIiKYHdj1hQk4r-3" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="536" y="76" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-6" parent="rnF52sBIiKYHdj1hQk4r-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ SendVerificationEmailAsync(name: string, email: string, verificationLink: string, ct): Task" vertex="1">
+                    <mxGeometry height="26" width="536" y="84" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-7" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IEmailSender&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="76" width="536" x="97.49777777777763" y="551.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-8" parent="rnF52sBIiKYHdj1hQk4r-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ SendVerificationEmailAsync(email: string, verificationLink: string, ct): Task" vertex="1">
+                    <mxGeometry height="26" width="536" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-9" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;Register.&amp;lt;rolle&amp;gt;.Request&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="120" width="182" x="875.4977777777776" y="66.49555555555662" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-10" parent="rnF52sBIiKYHdj1hQk4r-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ Name: string&lt;br&gt;+ Email: string&lt;br&gt;+ Password: string&lt;div&gt;+ Cvr: string&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70" width="182" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-11" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;Register.&amp;lt;rolle&amp;gt;.Endpoint&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="94" width="560" x="686.4977777777776" y="281.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-12" parent="rnF52sBIiKYHdj1hQk4r-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="&lt;u&gt;+ Map(IEndpointRouteBuilder auth): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;- HandleRequestAsync(request: Request, handler: Handler, ct): Task&amp;lt;IResult&amp;gt;&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="44" width="560" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-13" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;Register.&amp;lt;rolle&amp;gt;.Handler&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="128" width="460" x="736.4977777777776" y="506.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-14" parent="rnF52sBIiKYHdj1hQk4r-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="- identity: IIdentityService&lt;br&gt;- emailSender: IEmailSender" vertex="1">
+                    <mxGeometry height="44" width="460" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-15" parent="rnF52sBIiKYHdj1hQk4r-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="460" y="94" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-16" parent="rnF52sBIiKYHdj1hQk4r-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ HandleAsync(command: Command, ct): Task&amp;lt;RegisterResult&amp;gt;" vertex="1">
+                    <mxGeometry height="26" width="460" y="102" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-17" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;Register.&amp;lt;rolle&amp;gt;.Command&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="118.64" width="180" x="1029.9977777777776" y="699.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-18" parent="rnF52sBIiKYHdj1hQk4r-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ Name: string&lt;br&gt;+ Email: string&lt;br&gt;+ Password: string&lt;div&gt;+ Cvr: string&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="68.64" width="180" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-19" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;VerifyEmail.Endpoint&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="94" width="660" x="1144.4977777777776" y="98.49555555555662" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-20" parent="rnF52sBIiKYHdj1hQk4r-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="&lt;u&gt;+ Map(IEndpointRouteBuilder auth): void&lt;/u&gt;&lt;br&gt;&lt;u&gt;- HandleRequestAsync([AsParameters] request: Request, handler: Handler, ct): Task&amp;lt;IResult&amp;gt;&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="44" width="660" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-21" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;VerifyEmail.Request&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="94" width="182" x="1896.4977777777776" y="98.49555555555662" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-22" parent="rnF52sBIiKYHdj1hQk4r-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ UserId: Guid&lt;br&gt;+ Code: string" vertex="1">
+                    <mxGeometry height="44" width="182" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-23" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;VerifyEmail.&lt;/b&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Handler&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="114" width="460" x="1385.4977777777776" y="286.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-24" parent="rnF52sBIiKYHdj1hQk4r-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="- identity: IIdentityService" vertex="1">
+                    <mxGeometry height="30" width="460" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-25" parent="rnF52sBIiKYHdj1hQk4r-23" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="460" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-26" parent="rnF52sBIiKYHdj1hQk4r-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ HandleAsync(command: Command, ct): Task&amp;lt;bool&amp;gt;" vertex="1">
+                    <mxGeometry height="26" width="460" y="88" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-27" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IIdentityService&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="120" width="680" x="1275.4977777777776" y="539.9955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-28" parent="rnF52sBIiKYHdj1hQk4r-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ CreatePeerUserAsync(name: string, email: string, password: string, role: string, ct): Task&amp;lt;RegisterResult&amp;gt;&lt;br&gt;+ CreateOrganizationUserAsync(name: string, email: string, password: string, cvr: stringrole: string, ct): Task&amp;lt;RegisterResult&amp;gt;&lt;br&gt;&lt;div&gt;+ CreateEmailVerificationLinkAsync(email: string, ct): Task&amp;lt;string&amp;gt;&lt;br&gt;+ ConfirmEmailAsync(userId: Guid, code: string, ct): Task&amp;lt;bool&amp;gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70" width="680" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-29" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IdentityService&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="195" width="680" x="1275.4977777777776" y="740.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-30" parent="rnF52sBIiKYHdj1hQk4r-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="- db: UsersDbContext&lt;br&gt;- userManager: UserManager&amp;lt;ApplicationUser&amp;gt;&lt;br&gt;- emailVerification: IOptions&amp;lt;EmailVerificationOptions&amp;gt;" vertex="1">
+                    <mxGeometry height="50" width="680" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-31" parent="rnF52sBIiKYHdj1hQk4r-29" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="680" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-32" parent="rnF52sBIiKYHdj1hQk4r-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ CreatePeerUserAsync(name: string, email: string, password: string, role: string, ct): Task&amp;lt;RegisterResult&amp;gt;&lt;div&gt;+ CreateOrganizationUserAsync(name: string, email: string, password: string, cvr: string role: string, ct): Task&amp;lt;RegisterResult&amp;gt;&lt;br&gt;+ CreateEmailVerificationLinkAsync(email: string, ct): Task&amp;lt;string&amp;gt;&lt;br&gt;+ ConfirmEmailAsync(userId: Guid, code: string, ct): Task&amp;lt;bool&amp;gt;&lt;br&gt;- ToFailure(result IdentityResult): RegisterResult&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="87" width="680" y="108" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-33" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IdentityUser&amp;lt;Guid&amp;gt;&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="148" width="190" x="2007.9977777777776" y="551.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-34" parent="rnF52sBIiKYHdj1hQk4r-33" style="text;strokeColor=default;fillColor=default;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ Id: Guid&lt;br&gt;+ UserName: string?&lt;br&gt;+ Email: string?&lt;br&gt;+ EmailConfirmed: bool&lt;br&gt;+ PasswordHash: string?" vertex="1">
+                    <mxGeometry height="98" width="190" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-35" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;ApplicationUser&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="153" x="2044.9977777777776" y="799.9955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-36" parent="rnF52sBIiKYHdj1hQk4r-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ Name: string&lt;div&gt;+ Cvr: string?&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="153" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-37" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;i&gt;&amp;lt;&amp;lt;Framework&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;UserManager&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="150" width="549" x="994.9977777777776" y="1023.9955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-38" parent="rnF52sBIiKYHdj1hQk4r-37" style="text;strokeColor=default;fillColor=default;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ CreateAsync(): Task&amp;lt;IdentityResult&amp;gt;&lt;br&gt;+ AddToRoleAsync(): Task&amp;lt;IdentityResult&amp;gt;&lt;br&gt;+ FindByEmailAsync(): Task&amp;lt;UserT&amp;gt;&lt;br&gt;+ GenerateEmailConfirmationTokenAsync(): Task&amp;lt;string&amp;gt;&lt;br&gt;+ FindByIdAsync() Task&amp;lt;UserT&amp;gt;&lt;br&gt;+ ConfirmEmailAsync(): Task&amp;lt;IdentityResult&amp;gt;" vertex="1">
+                    <mxGeometry height="100" width="549" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-39" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;RegisterResult&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="190" width="524" x="439.717777777777" y="740.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-40" parent="rnF52sBIiKYHdj1hQk4r-39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ Outcome: RegisterOutcome&lt;br&gt;+ Errors: IReadOnlyDictionary&amp;lt;string, string[]&amp;gt;&lt;br&gt;+ /Succeeded: bool {readonly}" vertex="1">
+                    <mxGeometry height="62" width="524" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-41" parent="rnF52sBIiKYHdj1hQk4r-39" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="524" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-42" parent="rnF52sBIiKYHdj1hQk4r-39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="&lt;u&gt;+ Success(): RegisterResult&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ Invalid(errors: IReadOnlyDictionary&amp;lt;string, string[]&amp;gt;): RegisterResult&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ EmailTaken(errors: IReadOnlyDictionary&amp;lt;string, string[]&amp;gt;): RegisterResult&lt;/u&gt;&lt;div&gt;&lt;u&gt;+ CvrTaken(errors: IReadOnlyDictionary&amp;lt;string, string[]&amp;gt;): RegisterResult&lt;/u&gt;&lt;u&gt;&lt;/u&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70" width="524" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-43" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Enumeration&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;RegisterOutcome&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="120" width="153" x="735.4977777777776" y="991.4955555555566" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-44" parent="rnF52sBIiKYHdj1hQk4r-43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="Succeeded&lt;br&gt;InvalidInput&lt;br&gt;EmailTaken&lt;div&gt;CvrTaken&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70" width="153" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-45" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-3" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-1" value="-resend">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-46" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-3" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-47" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-11" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-9" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-48" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-11" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-13" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-49" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-13" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.0;exitY=0.6484;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-7" value="-emailSender">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-50" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-13" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=1.0;exitY=0.625;exitDx=0;exitDy=0;entryX=0.0;entryY=0.4538;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-27" value="-identity">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-51" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-13" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.2152;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-39" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-52" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-13" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.8065;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-17" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-53" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-19" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-21" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-54" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-19" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5394;exitY=1.0;exitDx=0;exitDy=0;entryX=0.25;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-23" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-55" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-23" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-27" value="-identity">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-56" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-29" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-27" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-57" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-29" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="rnF52sBIiKYHdj1hQk4r-35" value="creates">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-58" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-35" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.4967;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-33" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-59" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-32" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.8242;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-39" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-60" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-29" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.2492;exitY=1.0;exitDx=0;exitDy=0;entryX=0.7741;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-37" value="-userManager">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-61" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-29" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.7508;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-66" value="-db">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1768.5163780000003" y="1205.4955559999999" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-62" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-39" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=0.7996;exitY=1.0;exitDx=0;exitDy=0;entryX=0.4967;entryY=0.0;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-43" value="-Outcome">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-63" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;spacingTop=6;" value="&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;VerifyEmail.Command&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="87" width="153" x="1935.5" y="309.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-64" parent="rnF52sBIiKYHdj1hQk4r-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;whiteSpace=wrap;" value="+ UserId: Guid&lt;br&gt;+ Code: string&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="37" width="153" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-65" edge="1" parent="1" source="rnF52sBIiKYHdj1hQk4r-24" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;jumpStyle=arc;jumpSize=10;labelBackgroundColor=default;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rnF52sBIiKYHdj1hQk4r-63" value="uses">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1865.5" y="336.5" as="sourcePoint"/>
+                        <mxPoint x="1865.5" y="456.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;UnitOfWork&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;UsersDbContext&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="130" x="1755" y="1040" as="geometry"/>
+                </mxCell>
+                <mxCell id="rnF52sBIiKYHdj1hQk4r-67" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=280;height=19;align=left;" value="&lt;b&gt;cd US-01:&lt;/b&gt;&amp;nbsp;Registrer som &amp;lt;rolle&amp;gt; og verificér email" vertex="1">
+                    <mxGeometry height="1180" width="2195" x="40" y="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="td-fe" name="Frontend">
+        <mxGraphModel dx="1313" dy="983" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=285;height=15;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;cd US-01:&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Registrer som &amp;lt;rolle&amp;gt; og verificér email&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="932" width="1041" x="220" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-2" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;" value="&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;RegisterComponent&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="356" width="320" x="267.25" y="682.9998779296875" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-3" parent="6WCFPbU3vJU6i40CEmP1-2" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;- api: UsersApiService {readonly}&lt;/div&gt;&lt;div&gt;# accountTypes: readonly LabelValue[] {readonly}&lt;/div&gt;&lt;div&gt;# accountType: WritableSignal&amp;lt;AccountType&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# isOrganization: Signal&amp;lt;boolean&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# name: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# email: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# password: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# repeatedPassword: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# cvr: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# pending: WritableSignal&amp;lt;boolean&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# errors: WritableSignal&amp;lt;FieldErrors&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# formError: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;&lt;div&gt;# registeredEmail: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="204" width="320" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-4" parent="6WCFPbU3vJU6i40CEmP1-2" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="320" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-5" parent="6WCFPbU3vJU6i40CEmP1-2" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;# switchAccountType(type: string): void&lt;/div&gt;&lt;div&gt;# register(event: Event): void&lt;/div&gt;&lt;div&gt;- send(email: string): Observable&amp;lt;void&amp;gt;&lt;/div&gt;&lt;div&gt;- validate(): FieldErrors&lt;/div&gt;&lt;div&gt;- showError(error: unknown): void&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="98" width="320" y="258" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-6" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;" value="&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;VerifyEmailComponent&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="142" width="240" x="657.25" y="679.9998779296875" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-7" parent="6WCFPbU3vJU6i40CEmP1-6" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;- api: UsersApiService {readonly}&lt;/div&gt;&lt;div&gt;- router: Router {readonly}&lt;/div&gt;&lt;div&gt;# error: WritableSignal&amp;lt;string&amp;gt; {readonly}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="62" width="240" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-8" parent="6WCFPbU3vJU6i40CEmP1-6" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="240" y="108" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-9" parent="6WCFPbU3vJU6i40CEmP1-6" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;+ constructor()&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="26" width="240" y="116" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-10" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;" value="&lt;i&gt;&amp;lt;&amp;lt;Utility&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;auth-validation&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="232" width="430" x="267.25" y="359" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-11" parent="6WCFPbU3vJU6i40CEmP1-10" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;- EMAIL_PATTERN: RegExp {const}&lt;/div&gt;&lt;div&gt;- PASSWORD_RULES: string {const}&lt;/div&gt;&lt;div&gt;+ UNREACHABLE: string {const}&lt;/div&gt;&lt;div&gt;+ UNEXPECTED: string {const}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="72" width="430" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-12" parent="6WCFPbU3vJU6i40CEmP1-10" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="430" y="118" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-13" parent="6WCFPbU3vJU6i40CEmP1-10" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;+ nameError(name: string): string&lt;/div&gt;&lt;div&gt;+ emailError(email: string): string&lt;/div&gt;&lt;div&gt;+ passwordError(password: string): string&lt;/div&gt;&lt;div&gt;+ repeatedPasswordError(repeatedPassword: string, password: string): string&lt;/div&gt;&lt;div&gt;+ cvrError(cvr: string): string&lt;/div&gt;&lt;div&gt;+ problemOf(error: unknown): ProblemDetails | null&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="106" width="430" y="126" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-14" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;" value="&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;UsersApiService&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="158" width="460" x="657.25" y="1034" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-15" parent="6WCFPbU3vJU6i40CEmP1-14" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;- http: HttpClient {readonly}&lt;/div&gt;&lt;div&gt;- baseUrl: string {readonly}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="44" width="460" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-16" parent="6WCFPbU3vJU6i40CEmP1-14" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+                    <mxGeometry height="8" width="460" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-17" parent="6WCFPbU3vJU6i40CEmP1-14" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;+ registerPeer(request: RegisterPeerRequest): Observable&amp;lt;void&amp;gt;&lt;/div&gt;&lt;div&gt;+ registerOrganization(request: RegisterOrganizationRequest): Observable&amp;lt;void&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ verifyEmail(userId: string, code: string): Observable&amp;lt;void&amp;gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="460" y="98" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-18" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;swimlaneFillColor=#F8CECC;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;i&gt;&amp;lt;&amp;lt;Framework&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;Router&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="72" width="120" x="1016" y="561.9998779296875" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-19" parent="6WCFPbU3vJU6i40CEmP1-18" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=default;strokeColor=default;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="26" width="120" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-20" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#F8CECC;swimlaneFillColor=#F8CECC;strokeColor=#B85450;" value="&lt;i&gt;&amp;lt;&amp;lt;Framework&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;HttpClient&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="72" width="140" x="996.6500000000001" y="811.9998779296875" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-21" parent="6WCFPbU3vJU6i40CEmP1-20" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=default;strokeColor=default;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="26" width="140" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-22" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-2" style="endArrow=open;endFill=0;endSize=10;html=1;" target="6WCFPbU3vJU6i40CEmP1-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-23" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-6" style="endArrow=open;endFill=0;endSize=10;html=1;" target="6WCFPbU3vJU6i40CEmP1-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-24" connectable="0" parent="6WCFPbU3vJU6i40CEmP1-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="-api" vertex="1">
+                    <mxGeometry relative="1" x="-0.1521" as="geometry">
+                        <mxPoint x="15" y="31" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-25" connectable="0" parent="6WCFPbU3vJU6i40CEmP1-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="-api" vertex="1">
+                    <mxGeometry relative="1" x="-0.1521" as="geometry">
+                        <mxPoint x="-215" y="39" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-26" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-6" style="endArrow=open;endFill=0;endSize=10;html=1;" target="6WCFPbU3vJU6i40CEmP1-18" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-27" connectable="0" parent="6WCFPbU3vJU6i40CEmP1-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="-router" vertex="1">
+                    <mxGeometry relative="1" x="-0.0601" y="2" as="geometry">
+                        <mxPoint x="-51" y="-19" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-28" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-34" style="endArrow=open;endFill=0;endSize=10;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="6WCFPbU3vJU6i40CEmP1-18" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1365.118125" y="894.5" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-29" connectable="0" parent="6WCFPbU3vJU6i40CEmP1-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="-router" vertex="1">
+                    <mxGeometry relative="1" x="-0.1037" y="1" as="geometry">
+                        <mxPoint x="2" y="7" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-30" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-14" style="endArrow=open;endFill=0;endSize=10;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="6WCFPbU3vJU6i40CEmP1-20" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-31" connectable="0" parent="6WCFPbU3vJU6i40CEmP1-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="-http" vertex="1">
+                    <mxGeometry relative="1" x="0.0025" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-32" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-2" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;" target="6WCFPbU3vJU6i40CEmP1-10" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-33" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-6" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;" target="6WCFPbU3vJU6i40CEmP1-10" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-34" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=46;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;" value="&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;LoginComponent&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="180" x="831" y="392" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-35" parent="6WCFPbU3vJU6i40CEmP1-34" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fillColor=none;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- router: Router {readonly}&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;# verified: boolean {readonly}&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="44" width="180" y="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-36" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-34" style="endArrow=open;endFill=0;endSize=10;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="6WCFPbU3vJU6i40CEmP1-14" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1523.75" y="1309" as="sourcePoint"/>
+                        <mxPoint x="1784.75" y="1521" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-37" connectable="0" parent="6WCFPbU3vJU6i40CEmP1-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="-api" vertex="1">
+                    <mxGeometry relative="1" x="-0.1521" as="geometry">
+                        <mxPoint x="-13" y="25" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6WCFPbU3vJU6i40CEmP1-38" edge="1" parent="1" source="6WCFPbU3vJU6i40CEmP1-35" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="6WCFPbU3vJU6i40CEmP1-10" value="uses">
+                    <mxGeometry relative="1" x="0.2439" y="-1" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="1263.75" y="897.5" as="sourcePoint"/>
+                        <mxPoint x="1272.75" y="1035.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
