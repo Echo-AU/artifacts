@@ -7,9 +7,13 @@ Storys egne "2 - klasser"-sider (`US4a/BE/US4a_{1,2}_*.drawio` og
 `US4a/FE/US4a_{1,2}_*.drawio`), kombineret fra Create- og Publish-flowet.
 
 Da dette er den første User Story i kæden, er der ikke noget "forrige"
-diagram at sammenligne med — alt herunder er baseline. Fra og med US4b
-tilføjes et afsnit **"Nyt i denne User Story"**, og nye klasser markeres
-grønne i mermaid-diagrammet (`classDef new fill:#d5e8d4,stroke:#82b366`).
+diagram at sammenligne med — alt herunder er baseline. Fra og med US4b er
+hvert nyt dokument et **delta**: det gentegner ikke dette dokuments klasser,
+men viser kun (a) helt nye klasser i fuld detalje, og (b) nye
+metoder/attributter/relationer på klasser, der allerede findes her — se det
+forrige dokument i kæden for alt andet. En klasse, der kun nævnes i en ny
+relation uden selv at få sin egen `class`-blok i det nye dokument, er
+uændret og allerede fuldt beskrevet i et tidligere dokument.
 
 Generiske, genbrugelige UI-komponenter (knapper, dialoger, inputs mv.) er
 bevidst udeladt her — de opsummeres i stedet i en separat komponent-tabel
