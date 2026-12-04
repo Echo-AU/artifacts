@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="tuJT6qatMfonbII3ISl6" name="Legend">
-        <mxGraphModel dx="1405" dy="1051" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1400" dy="1051" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="5WYrZuk4ZtEatzkolEc--0"/>
                 <mxCell id="5WYrZuk4ZtEatzkolEc--1" parent="5WYrZuk4ZtEatzkolEc--0"/>
@@ -110,7 +110,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="DprH_HIkptfBQuKKiKR2" name="State Machine Diagram - Task">
-        <mxGraphModel dx="3661" dy="2739" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1605" dy="1205" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="onxDQ_frJwqyQMBV9wUu-0"/>
                 <mxCell id="onxDQ_frJwqyQMBV9wUu-1" parent="onxDQ_frJwqyQMBV9wUu-0"/>
