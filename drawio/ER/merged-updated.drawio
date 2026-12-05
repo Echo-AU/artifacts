@@ -1,11 +1,14 @@
 <mxfile host="65bd71144e">
     <diagram id="DZA5372BFVUXmnytjdUz" name="Page-1">
-        <mxGraphModel dx="1634" dy="934" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="797" dy="454" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="H9EHVCeswjmIloVtnmGa-523" edge="1" parent="1" source="H9EHVCeswjmIloVtnmGa-525" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="H9EHVCeswjmIloVtnmGa-622">
-                    <mxGeometry relative="1" as="geometry"/>
+                <mxCell id="H9EHVCeswjmIloVtnmGa-523" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="610.25" y="620" as="sourcePoint"/>
+                        <mxPoint x="420" y="728" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="H9EHVCeswjmIloVtnmGa-524" parent="H9EHVCeswjmIloVtnmGa-523" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;labelBackgroundColor=#ffffff;" value="N" vertex="1">
                     <mxGeometry height="26" relative="1" width="28" x="-0.8" y="-15" as="geometry">
@@ -1160,8 +1163,8 @@
                     <mxGeometry relative="1" x="-0.0002" as="geometry">
                         <Array as="points">
                             <mxPoint x="788.8" y="690"/>
-                            <mxPoint x="1184" y="690"/>
-                            <mxPoint x="1184" y="1240"/>
+                            <mxPoint x="840" y="690"/>
+                            <mxPoint x="840" y="1240"/>
                             <mxPoint x="395" y="1240"/>
                         </Array>
                         <mxPoint x="1260" y="1229" as="sourcePoint"/>
@@ -1451,7 +1454,7 @@
                         <mxRectangle height="29" width="128" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="H9EHVCeswjmIloVtnmGa-982" edge="1" parent="1" source="H9EHVCeswjmIloVtnmGa-761" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="H9EHVCeswjmIloVtnmGa-625" value="">
+                <mxCell id="H9EHVCeswjmIloVtnmGa-982" edge="1" parent="1" source="H9EHVCeswjmIloVtnmGa-761" style="edgeStyle=none;shape=connector;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=none;endFill=0;" target="H9EHVCeswjmIloVtnmGa-634" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1669" y="531" as="sourcePoint"/>
                         <mxPoint x="2011" y="531" as="targetPoint"/>
@@ -1467,17 +1470,8 @@
                         <mxPoint x="-62" y="-6" as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="H9EHVCeswjmIloVtnmGa-1001" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=12;fontSize=16;" value="Notation: 1 / N angiver maksimum ved den pågældende entity. En cirkel på samme linjestykke sænker minimum til 0. Uden cirkel er minimum 1. Eksempel: User 1 — opretter — ○ N Task betyder, at en User kan oprette 0..N Tasks, og hver Task har præcis 1 User." vertex="1">
-                    <mxGeometry height="150" width="530" x="2728" y="710" as="geometry"/>
-                </mxCell>
                 <mxCell id="H9EHVCeswjmIloVtnmGa-1002" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=12;fontSize=16;" value="Constraint: Hver Task er præcis én af OrganizationTask og PeerTask (total og disjunkt specialisering). OrganizationTask oprettes af en User med rolle Organization; PeerTask oprettes af en User med rolle Peer." vertex="1">
-                    <mxGeometry height="115" width="530" x="2728" y="890" as="geometry"/>
-                </mxCell>
-                <mxCell id="H9EHVCeswjmIloVtnmGa-1003" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=12;fontSize=16;" value="Antagelser til afklaring:&#xa;• Account er nu generaliseret: ejes af en vilkårlig User (0..N konti, højst én pr. Asset) eller slet ingen (platformskonti: KARMA_ISSUANCE, ESCROW, EXTERNAL).&#xa;• En Transaction oprettes altid med præcis 2 LedgerEntries i samme transaktion (Transaction.Initiate); den afventer stadig PENDING, før den er POSTED.&#xa;• Transaction har nu tre nullable oprindelser (task_id, contribution_id, redemption_id). En CHECK-constraint (num_nonnulls &lt;= 1) sikrer højst én er udfyldt; alle tre kan være NULL (fx DEPOSIT/PAYOUT)." vertex="1">
-                    <mxGeometry height="280" width="530" x="2728" y="1050" as="geometry"/>
-                </mxCell>
-                <mxCell id="H9EHVCeswjmIloVtnmGa-1004" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=12;fontSize=16;" value="Constraint: Kun en accepteret Application kan resultere i en Contribution. application_id er UNIQUE: højst én Contribution pr. Application. N på Transaction-siden tillader flere posteringer, fx en senere korrektion; de nuværende FK-felter er ikke UNIQUE." vertex="1">
-                    <mxGeometry height="160" width="530" x="2728" y="1370" as="geometry"/>
+                    <mxGeometry height="115" width="530" x="2137.5" y="290" as="geometry"/>
                 </mxCell>
                 <mxCell id="H9EHVCeswjmIloVtnmGa-1005" parent="1" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;labelBackgroundColor=#ffffff;" value="n" vertex="1">
                     <mxGeometry height="26" width="28" x="2421.5" y="580" as="geometry"/>
@@ -1735,7 +1729,12 @@
                     <mxGeometry height="26" relative="1" width="28" as="geometry"/>
                 </mxCell>
                 <mxCell id="echoERp-tt-e2" edge="1" parent="1" source="echoERp-tt-rh" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="H9EHVCeswjmIloVtnmGa-777">
-                    <mxGeometry relative="1" as="geometry"/>
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1490" y="174.5"/>
+                            <mxPoint x="1490" y="2234"/>
+                        </Array>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="echoERp-tt-l2" parent="echoERp-tt-e2" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;labelBackgroundColor=#ffffff;" value="N" vertex="1">
                     <mxGeometry height="26" relative="1" width="28" as="geometry"/>
@@ -1744,7 +1743,12 @@
                     <mxGeometry height="49" width="159" x="2000" y="250" as="geometry"/>
                 </mxCell>
                 <mxCell id="echoERp-ur-e1" edge="1" parent="1" source="H9EHVCeswjmIloVtnmGa-525" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="echoERp-ur-rh">
-                    <mxGeometry relative="1" as="geometry"/>
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="899.5" y="370"/>
+                            <mxPoint x="2079.5" y="370"/>
+                        </Array>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="echoERp-ur-l1" parent="echoERp-ur-e1" style="text;html=0;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;labelBackgroundColor=#ffffff;" value="1" vertex="1">
                     <mxGeometry height="26" relative="1" width="28" as="geometry"/>
