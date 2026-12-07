@@ -13,16 +13,16 @@ Indeholder:
 ## Bilag B - Afgrænsning.pdf [x]
 Indeholder uddybning af visse IFK.
 
-## Bilag C - Process
+## Bilag C - Process [-]
 Indeholder:
-* Anvendelse af SCRUM.pdf
-* GANNT diagram.png
+* GANNT diagram.png [x]
+* Gruppekontrakt [x]
 * Mødeindkaldelse (mappe)
 * Mødereferat (mappe)
 * Processbeskrivelse.pdf
 * GAI deklarationer (mappe)
 
-## Bilag D - Analyse [x]
+## Bilag D - Analyse [-](mangler guide.pdf)
 Indeholder:
 * guide.pdf (visning af excalidraw filer)
 * Analyse.pdf
@@ -40,7 +40,7 @@ Indeholder:
 * echo-design-system.html
 * component-library.pdf
 
-## Bilag F - Arkitektur
+## Bilag F - Arkitektur [-](mangler guide.pdf + resterende US)
 * guide.pdf (visning af drawio filer)
 * Applikationsmodeller (mappe)
     * drawio filer
@@ -49,12 +49,12 @@ Indeholder:
     * Systemsekvensdiagrammer
     * Applikationsmodeller
 
-## Bilag G - Design
+## Bilag G - Design [-](mangler guide.pdf + opdateret ER + Design.pdf)
 * guide.pdf (visning af drawio filer)
 * Design.pdf
 * ER.drawio
 
-## Bilag H - Test.pdf
+## Bilag H - Test.pdf [-](mangler alt)
 * Modultest
 * Integrationstest
 * Accepttest
