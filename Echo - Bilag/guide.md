@@ -22,26 +22,26 @@ Indeholder:
 * Processbeskrivelse.pdf
 * GAI deklarationer (mappe)
 
-## Bilag D - Analyse [-](mangler guide.pdf)
+## Bilag D - Analyse [x]
 Indeholder:
-* guide.pdf (visning af excalidraw filer)
-* Analyse.pdf
+* guide.pdf (visning af excalidraw filer) [x]
+* Analyse.pdf [x]
     * Risikoanalyse
     * Teknisk analyse
         * Systemarkitektur
         * Backend
         * Frontend
         * Database
-    * UI/UX analyse
-* excalidraw mocks (mappe)
-* ui-mocks.pdf
+    * UI/UX analys
+* excalidraw mocks (mappe) [x]
+* ui-mocks.pdf [x]
 
-## Bilag E - Component Bibliotek    
-* echo-design-system.html
-* component-library.pdf
+## Bilag E - Component Bibliotek [x]
+* echo-design-system.html [x]
+* component-library.pdf [x]
 
-## Bilag F - Arkitektur [-](mangler guide.pdf + resterende US)
-* guide.pdf (visning af drawio filer)
+## Bilag F - Arkitektur [-](mangler resterende US)
+* guide.pdf (visning af drawio filer) [x]
 * Applikationsmodeller (mappe)
     * drawio filer
 * Arkitektur.pdf
@@ -49,12 +49,14 @@ Indeholder:
     * Systemsekvensdiagrammer
     * Applikationsmodeller
 
-## Bilag G - Design [-](mangler guide.pdf + opdateret ER + Design.pdf)
-* guide.pdf (visning af drawio filer)
+## Bilag G - Design [-](opdateret ER + Design.pdf)
+* guide.pdf (visning af drawio filer) [x]
 * Design.pdf
 * ER.drawio
 
-## Bilag H - Test.pdf [-](mangler alt)
-* Modultest
-* Integrationstest
-* Accepttest
+## Bilag H - Test.pdf [-](mangler accepttest + coverage)
+* Test.pdf
+    * Modultest [x]
+    * Integrationstest [x]
+    * Accepttest
+* Coverage.html

@@ -1,0 +1,303 @@
+Summary
+  Generated on: 11/26/2026 - 1:19:03 PM
+  Parser: MultiReport (6x Cobertura)
+  Assemblies: 7
+  Classes: 270
+  Files: 235
+  Line coverage: 96%
+  Covered lines: 2694
+  Uncovered lines: 111
+  Coverable lines: 2805
+  Total lines: 6130
+  Branch coverage: 84.7% (535 of 631)
+  Covered branches: 535
+  Total branches: 631
+  Method coverage: 98.3% (526 of 535)
+  Full method coverage: 93.4% (500 of 535)
+  Covered methods: 526
+  Fully covered methods: 500
+  Total methods: 535
+
+EchoBackend                                                                                 94.8%
+  EchoBackend.DevelopmentSeeder                                                              100%
+  EchoBackend.ErrorHandling.DatabaseUnavailableExceptionHandler                              100%
+  EchoBackend.MigrationExtensions                                                            100%
+  Program                                                                                   89.7%
+
+EchoBackend.Modules.Payments                                                                97.8%
+  EchoBackend.Modules.Payments.Api.BalanceResponse                                           100%
+  EchoBackend.Modules.Payments.Api.PaymentEndpoints                                         81.5%
+  EchoBackend.Modules.Payments.Api.PayoutRequest                                             100%
+  EchoBackend.Modules.Payments.Api.TransactionResponse                                       100%
+  EchoBackend.Modules.Payments.Application.AccountRef                                        100%
+  EchoBackend.Modules.Payments.Application.GetBalance.Balance                                100%
+  EchoBackend.Modules.Payments.Application.GetBalance.Handler                                100%
+  EchoBackend.Modules.Payments.Application.GetBalance.Query                                  100%
+  EchoBackend.Modules.Payments.Application.GetHistory.Handler                                100%
+  EchoBackend.Modules.Payments.Application.GetHistory.Query                                  100%
+  EchoBackend.Modules.Payments.Application.HoldEscrow.Handler                                100%
+  EchoBackend.Modules.Payments.Application.LedgerLine                                        100%
+  EchoBackend.Modules.Payments.Application.PayOut.Command                                    100%
+  EchoBackend.Modules.Payments.Application.PayOut.Handler                                    100%
+  EchoBackend.Modules.Payments.Application.RedeemReward.Handler                              100%
+  EchoBackend.Modules.Payments.Application.RefundEscrow.Handler                              100%
+  EchoBackend.Modules.Payments.Application.ReleaseEscrow.Handler                             100%
+  EchoBackend.Modules.Payments.Application.RewardContribution.Handler                        100%
+  EchoBackend.Modules.Payments.Application.TransferRequest                                   100%
+  EchoBackend.Modules.Payments.Application.TransferResult                                    100%
+  EchoBackend.Modules.Payments.Application.Transfers                                         100%
+  EchoBackend.Modules.Payments.Domain.Account                                                100%
+  EchoBackend.Modules.Payments.Domain.LedgerEntry                                            100%
+  EchoBackend.Modules.Payments.Domain.Money                                                  100%
+  EchoBackend.Modules.Payments.Domain.SystemAccounts                                         100%
+  EchoBackend.Modules.Payments.Domain.Transaction                                            100%
+  EchoBackend.Modules.Payments.Infrastructure.AccountConfiguration                           100%
+  EchoBackend.Modules.Payments.Infrastructure.FakePaymentProvider                            100%
+  EchoBackend.Modules.Payments.Infrastructure.LedgerEntryConfiguration                       100%
+  EchoBackend.Modules.Payments.Infrastructure.LedgerService                                 97.5%
+  EchoBackend.Modules.Payments.Infrastructure.Persistence.PaymentsDbContext                  100%
+  EchoBackend.Modules.Payments.Infrastructure.TransactionConfiguration                       100%
+  EchoBackend.Modules.Payments.PaymentsModule                                                100%
+
+EchoBackend.Modules.Payments.Contracts                                                       100%
+  EchoBackend.Modules.Payments.Contracts.HoldEscrowCommand                                   100%
+  EchoBackend.Modules.Payments.Contracts.RedeemRewardCommand                                 100%
+  EchoBackend.Modules.Payments.Contracts.RefundEscrowCommand                                 100%
+  EchoBackend.Modules.Payments.Contracts.ReleaseEscrowCommand                                100%
+  EchoBackend.Modules.Payments.Contracts.RewardContributionCommand                           100%
+
+EchoBackend.Modules.Rewards                                                                 97.9%
+  EchoBackend.Modules.Rewards.Api.Redemptions.GetMyRedemptionsEndpoint                       100%
+  EchoBackend.Modules.Rewards.Api.Redemptions.RedeemRewardEndpoint                          93.7%
+  EchoBackend.Modules.Rewards.Api.Redemptions.RedemptionEndpoints                            100%
+  EchoBackend.Modules.Rewards.Api.Redemptions.RedemptionResponse                             100%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.CreateRewardCategoryEndpoint              100%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.CreateRewardCategoryRequest               100%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.CreateRewardCategoryResponse              100%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.DeleteRewardCategoryEndpoint             90.9%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.GetRewardCategoriesEndpoint               100%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.GetRewardCategoriesResponse               100%
+  EchoBackend.Modules.Rewards.Api.RewardCategories.RewardCategoryEndpoints                   100%
+  EchoBackend.Modules.Rewards.Api.Rewards.CreateRewardEndpoint                               100%
+  EchoBackend.Modules.Rewards.Api.Rewards.CreateRewardRequest                                100%
+  EchoBackend.Modules.Rewards.Api.Rewards.CreateRewardResponse                               100%
+  EchoBackend.Modules.Rewards.Api.Rewards.GetActiveRewardsEndpoint                           100%
+  EchoBackend.Modules.Rewards.Api.Rewards.GetMyRewardsEndpoint                               100%
+  EchoBackend.Modules.Rewards.Api.Rewards.GetRedemptionStatsEndpoint                         100%
+  EchoBackend.Modules.Rewards.Api.Rewards.RedemptionDayResponse                              100%
+  EchoBackend.Modules.Rewards.Api.Rewards.RedemptionStatsResponse                            100%
+  EchoBackend.Modules.Rewards.Api.Rewards.RewardCategoryResponse                             100%
+  EchoBackend.Modules.Rewards.Api.Rewards.RewardEndpoints                                    100%
+  EchoBackend.Modules.Rewards.Api.Rewards.RewardOutcomeResults                              85.7%
+  EchoBackend.Modules.Rewards.Api.Rewards.RewardResponse                                     100%
+  EchoBackend.Modules.Rewards.Api.Rewards.UpdateRewardEndpoint                               100%
+  EchoBackend.Modules.Rewards.Api.Rewards.UpdateRewardRequest                                100%
+  EchoBackend.Modules.Rewards.Api.Rewards.WithdrawRewardEndpoint                             100%
+  EchoBackend.Modules.Rewards.Application.Redemptions.GetMyRedemptions.Handler               100%
+  EchoBackend.Modules.Rewards.Application.Redemptions.GetMyRedemptions.Query                 100%
+  EchoBackend.Modules.Rewards.Application.Redemptions.RedeemResult                           100%
+  EchoBackend.Modules.Rewards.Application.Redemptions.RedeemReward.Command                   100%
+  EchoBackend.Modules.Rewards.Application.Redemptions.RedeemReward.Handler                   100%
+  EchoBackend.Modules.Rewards.Application.Redemptions.RedemptionDto                          100%
+  EchoBackend.Modules.Rewards.Application.RewardCategories.CreateRewardCategory.Command      100%
+  EchoBackend.Modules.Rewards.Application.RewardCategories.CreateRewardCategory.Handler      100%
+  EchoBackend.Modules.Rewards.Application.RewardCategories.DeleteRewardCategory.Command      100%
+  EchoBackend.Modules.Rewards.Application.RewardCategories.DeleteRewardCategory.Handler      100%
+  EchoBackend.Modules.Rewards.Application.RewardCategories.GetRewardCategories.Handler       100%
+  EchoBackend.Modules.Rewards.Application.RewardCategories.RewardCategoryDto                 100%
+  EchoBackend.Modules.Rewards.Application.Rewards.CreateReward.Command                       100%
+  EchoBackend.Modules.Rewards.Application.Rewards.CreateReward.Handler                       100%
+  EchoBackend.Modules.Rewards.Application.Rewards.CreateRewardResult                         100%
+  EchoBackend.Modules.Rewards.Application.Rewards.GetActiveRewards.Handler                   100%
+  EchoBackend.Modules.Rewards.Application.Rewards.GetMyRewards.Handler                       100%
+  EchoBackend.Modules.Rewards.Application.Rewards.GetMyRewards.Query                         100%
+  EchoBackend.Modules.Rewards.Application.Rewards.GetRedemptionStats.Handler                 100%
+  EchoBackend.Modules.Rewards.Application.Rewards.GetRedemptionStats.Query                   100%
+  EchoBackend.Modules.Rewards.Application.Rewards.RedemptionDayDto                           100%
+  EchoBackend.Modules.Rewards.Application.Rewards.RedemptionStatsDto                         100%
+  EchoBackend.Modules.Rewards.Application.Rewards.RewardContent                              100%
+  EchoBackend.Modules.Rewards.Application.Rewards.RewardDto                                  100%
+  EchoBackend.Modules.Rewards.Application.Rewards.UpdateReward.Command                       100%
+  EchoBackend.Modules.Rewards.Application.Rewards.UpdateReward.Handler                       100%
+  EchoBackend.Modules.Rewards.Application.Rewards.WithdrawReward.Command                     100%
+  EchoBackend.Modules.Rewards.Application.Rewards.WithdrawReward.Handler                     100%
+  EchoBackend.Modules.Rewards.Domain.Redemptions.Redemption                                  100%
+  EchoBackend.Modules.Rewards.Domain.Redemptions.RedemptionCode                              100%
+  EchoBackend.Modules.Rewards.Domain.RewardCategories.RewardCategory                         100%
+  EchoBackend.Modules.Rewards.Domain.Rewards.Reward                                          100%
+  EchoBackend.Modules.Rewards.Infrastructure.Persistence.RewardsDbContext                    100%
+  EchoBackend.Modules.Rewards.Infrastructure.Redemptions.RedemptionConfiguration             100%
+  EchoBackend.Modules.Rewards.Infrastructure.Redemptions.RedemptionService                  87.5%
+  EchoBackend.Modules.Rewards.Infrastructure.RewardCategories.RewardCategoryConfiguration    100%
+  EchoBackend.Modules.Rewards.Infrastructure.RewardCategories.RewardCategoryService          100%
+  EchoBackend.Modules.Rewards.Infrastructure.Rewards.RewardConfiguration                     100%
+  EchoBackend.Modules.Rewards.Infrastructure.Rewards.RewardService                           100%
+  EchoBackend.Modules.Rewards.RewardsModule                                                  100%
+
+EchoBackend.Modules.Tasks                                                                   96.2%
+  EchoBackend.Modules.Tasks.Api.CompleteTaskEndpoint                                         100%
+  EchoBackend.Modules.Tasks.Api.Contributions.ContributionEndpoints                          100%
+  EchoBackend.Modules.Tasks.Api.Contributions.ContributionResponse                           100%
+  EchoBackend.Modules.Tasks.Api.Contributions.GetTaskContributionEndpoint                    100%
+  EchoBackend.Modules.Tasks.Api.Contributions.GetTaskContributionsEndpoint                   100%
+  EchoBackend.Modules.Tasks.Api.CreateOrganizationTaskEndpoint                               100%
+  EchoBackend.Modules.Tasks.Api.CreateOrganizationTaskRequest                                100%
+  EchoBackend.Modules.Tasks.Api.CreateOrganizationTaskResponse                               100%
+  EchoBackend.Modules.Tasks.Api.CreatePeerTaskEndpoint                                       100%
+  EchoBackend.Modules.Tasks.Api.CreatePeerTaskRequest                                        100%
+  EchoBackend.Modules.Tasks.Api.CreatePeerTaskResponse                                       100%
+  EchoBackend.Modules.Tasks.Api.DeleteTaskEndpoint                                           100%
+  EchoBackend.Modules.Tasks.Api.GetMyTasksEndpoint                                           100%
+  EchoBackend.Modules.Tasks.Api.GetOpenTasksEndpoint                                         100%
+  EchoBackend.Modules.Tasks.Api.GetTaskEndpoint                                              100%
+  EchoBackend.Modules.Tasks.Api.Ratings.RatingEndpoints                                      100%
+  EchoBackend.Modules.Tasks.Api.Ratings.RatingOutcomeResults                                  80%
+  EchoBackend.Modules.Tasks.Api.Ratings.SubmitRatingEndpoint                                 100%
+  EchoBackend.Modules.Tasks.Api.Ratings.SubmitRatingRequest                                  100%
+  EchoBackend.Modules.Tasks.Api.StartTaskEndpoint                                            100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.AcceptTaskApplicationEndpoint               100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.ApplicationOutcomeResults                  84.6%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.ApplyToTaskEndpoint                         100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.ApplyToTaskRequest                          100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.ApplyToTaskResponse                         100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.GetMyApplicationsEndpoint                   100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.GetTaskApplicationEndpoint                  100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.GetTaskApplicationsEndpoint                 100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.RejectTaskApplicationEndpoint               100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.TaskApplicationEndpoints                    100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.TaskApplicationResponse                     100%
+  EchoBackend.Modules.Tasks.Api.TaskApplications.WithdrawTaskApplicationEndpoint             100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.CreateTaskCategoryEndpoint                    100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.CreateTaskCategoryRequest                     100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.CreateTaskCategoryResponse                    100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.DeleteTaskCategoryEndpoint                    100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.GetTaskCategoriesEndpoint                     100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.GetTaskCategoriesResponse                     100%
+  EchoBackend.Modules.Tasks.Api.TaskCategories.TaskCategoryEndpoints                         100%
+  EchoBackend.Modules.Tasks.Api.TaskCategoryResponse                                         100%
+  EchoBackend.Modules.Tasks.Api.TaskEndpoints                                                100%
+  EchoBackend.Modules.Tasks.Api.TaskOutcomeResults                                          84.6%
+  EchoBackend.Modules.Tasks.Api.TaskResponse                                                 100%
+  EchoBackend.Modules.Tasks.Api.TaskRewardResponse                                           100%
+  EchoBackend.Modules.Tasks.Api.UpdateTaskContentEndpoint                                    100%
+  EchoBackend.Modules.Tasks.Api.UpdateTaskContentRequest                                     100%
+  EchoBackend.Modules.Tasks.Api.UpdateTaskStatusEndpoint                                     100%
+  EchoBackend.Modules.Tasks.Api.UpdateTaskStatusRequest                                      100%
+  EchoBackend.Modules.Tasks.Application.CompleteTask.Command                                 100%
+  EchoBackend.Modules.Tasks.Application.CompleteTask.Handler                                 100%
+  EchoBackend.Modules.Tasks.Application.Contributions.ContributionDto                        100%
+  EchoBackend.Modules.Tasks.Application.Contributions.GetTaskContribution.Handler            100%
+  EchoBackend.Modules.Tasks.Application.Contributions.GetTaskContribution.Query              100%
+  EchoBackend.Modules.Tasks.Application.Contributions.GetTaskContributions.Handler           100%
+  EchoBackend.Modules.Tasks.Application.Contributions.GetTaskContributions.Query             100%
+  EchoBackend.Modules.Tasks.Application.CreateOrganizationTask.Command                       100%
+  EchoBackend.Modules.Tasks.Application.CreateOrganizationTask.Handler                       100%
+  EchoBackend.Modules.Tasks.Application.CreatePeerTask.Command                               100%
+  EchoBackend.Modules.Tasks.Application.CreatePeerTask.Handler                               100%
+  EchoBackend.Modules.Tasks.Application.CreateTaskResult                                     100%
+  EchoBackend.Modules.Tasks.Application.DeleteTask.Command                                   100%
+  EchoBackend.Modules.Tasks.Application.DeleteTask.Handler                                   100%
+  EchoBackend.Modules.Tasks.Application.GetMyTasks.Handler                                   100%
+  EchoBackend.Modules.Tasks.Application.GetMyTasks.Query                                     100%
+  EchoBackend.Modules.Tasks.Application.GetOpenTasks.Handler                                 100%
+  EchoBackend.Modules.Tasks.Application.GetOpenTasks.Query                                   100%
+  EchoBackend.Modules.Tasks.Application.GetTask.Handler                                      100%
+  EchoBackend.Modules.Tasks.Application.GetTask.Query                                        100%
+  EchoBackend.Modules.Tasks.Application.Ratings.SubmitRating.Command                         100%
+  EchoBackend.Modules.Tasks.Application.Ratings.SubmitRating.Handler                         100%
+  EchoBackend.Modules.Tasks.Application.StartTask.Command                                    100%
+  EchoBackend.Modules.Tasks.Application.StartTask.Handler                                    100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.AcceptTaskApplication.Command       100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.AcceptTaskApplication.Handler       100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.ApplyResult                         100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.ApplyToTask.Command                 100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.ApplyToTask.Handler                 100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.GetMyApplications.Handler           100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.GetMyApplications.Query             100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.GetTaskApplication.Handler          100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.GetTaskApplication.Query            100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.GetTaskApplications.Handler         100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.GetTaskApplications.Query           100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.RejectTaskApplication.Command       100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.RejectTaskApplication.Handler       100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.TaskApplicationDto                  100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.WithdrawTaskApplication.Command     100%
+  EchoBackend.Modules.Tasks.Application.TaskApplications.WithdrawTaskApplication.Handler     100%
+  EchoBackend.Modules.Tasks.Application.TaskCategories.CreateTaskCategory.Command            100%
+  EchoBackend.Modules.Tasks.Application.TaskCategories.CreateTaskCategory.Handler            100%
+  EchoBackend.Modules.Tasks.Application.TaskCategories.DeleteTaskCategory.Command            100%
+  EchoBackend.Modules.Tasks.Application.TaskCategories.DeleteTaskCategory.Handler            100%
+  EchoBackend.Modules.Tasks.Application.TaskCategories.GetTaskCategories.Handler             100%
+  EchoBackend.Modules.Tasks.Application.TaskCategories.TaskCategoryDto                       100%
+  EchoBackend.Modules.Tasks.Application.TaskContent                                          100%
+  EchoBackend.Modules.Tasks.Application.TaskDto                                              100%
+  EchoBackend.Modules.Tasks.Application.UpdateTaskContent.Command                            100%
+  EchoBackend.Modules.Tasks.Application.UpdateTaskContent.Handler                            100%
+  EchoBackend.Modules.Tasks.Application.UpdateTaskStatus.Command                             100%
+  EchoBackend.Modules.Tasks.Application.UpdateTaskStatus.Handler                             100%
+  EchoBackend.Modules.Tasks.DevelopmentSeed                                                 82.7%
+  EchoBackend.Modules.Tasks.Domain.Contributions.Contribution                                100%
+  EchoBackend.Modules.Tasks.Domain.Contributions.TaskApplication                             100%
+  EchoBackend.Modules.Tasks.Domain.PeerTask                                                    0%
+  EchoBackend.Modules.Tasks.Domain.Ratings.Rating                                            100%
+  EchoBackend.Modules.Tasks.Domain.Task                                                      100%
+  EchoBackend.Modules.Tasks.Domain.TaskCategories.TaskCategory                               100%
+  EchoBackend.Modules.Tasks.Infrastructure.ContributionQueries                               100%
+  EchoBackend.Modules.Tasks.Infrastructure.Contributions.ContributionConfiguration           100%
+  EchoBackend.Modules.Tasks.Infrastructure.Contributions.ContributionService                93.3%
+  EchoBackend.Modules.Tasks.Infrastructure.OrganizationTaskConfiguration                     100%
+  EchoBackend.Modules.Tasks.Infrastructure.PeerTaskConfiguration                             100%
+  EchoBackend.Modules.Tasks.Infrastructure.Persistence.TasksDbContext                       87.8%
+  EchoBackend.Modules.Tasks.Infrastructure.Ratings.RatingConfiguration                       100%
+  EchoBackend.Modules.Tasks.Infrastructure.Ratings.RatingService                            85.9%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskApplications.TaskApplicationConfiguration     100%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskApplications.TaskApplicationService            95%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskCategories.TaskCategoryConfiguration          100%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskCategories.TaskCategoryService                100%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskConfiguration                                 100%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskService                                      96.5%
+  EchoBackend.Modules.Tasks.Infrastructure.TaskService.TaskRow                               100%
+  EchoBackend.Modules.Tasks.TasksModule                                                      100%
+
+EchoBackend.Modules.Users                                                                   91.1%
+  EchoBackend.Modules.Users.AccountSeed                                                      100%
+  EchoBackend.Modules.Users.Api.Login.Endpoint                                               100%
+  EchoBackend.Modules.Users.Api.Login.Request                                                100%
+  EchoBackend.Modules.Users.Api.Logout.Endpoint                                              100%
+  EchoBackend.Modules.Users.Api.Me.Endpoint                                                  100%
+  EchoBackend.Modules.Users.Api.Me.Response                                                  100%
+  EchoBackend.Modules.Users.Api.Register.Organization.Endpoint                               100%
+  EchoBackend.Modules.Users.Api.Register.Organization.Request                                100%
+  EchoBackend.Modules.Users.Api.Register.Peer.Endpoint                                       100%
+  EchoBackend.Modules.Users.Api.Register.Peer.Request                                        100%
+  EchoBackend.Modules.Users.Api.UserEndpoints                                                100%
+  EchoBackend.Modules.Users.Api.VerifyEmail.Endpoint                                         100%
+  EchoBackend.Modules.Users.Api.VerifyEmail.Request                                          100%
+  EchoBackend.Modules.Users.Application.Login.Command                                        100%
+  EchoBackend.Modules.Users.Application.Login.Handler                                        100%
+  EchoBackend.Modules.Users.Application.Logout.Command                                       100%
+  EchoBackend.Modules.Users.Application.Logout.Handler                                       100%
+  EchoBackend.Modules.Users.Application.Me.Handler                                           100%
+  EchoBackend.Modules.Users.Application.Me.Query                                             100%
+  EchoBackend.Modules.Users.Application.Me.SignedInUser                                      100%
+  EchoBackend.Modules.Users.Application.Register.Organization.Command                        100%
+  EchoBackend.Modules.Users.Application.Register.Organization.Handler                        100%
+  EchoBackend.Modules.Users.Application.Register.Peer.Command                                100%
+  EchoBackend.Modules.Users.Application.Register.Peer.Handler                                100%
+  EchoBackend.Modules.Users.Application.Register.RegisterResult                              100%
+  EchoBackend.Modules.Users.Application.VerifyEmail.Command                                  100%
+  EchoBackend.Modules.Users.Application.VerifyEmail.Handler                                  100%
+  EchoBackend.Modules.Users.DevelopmentSeed                                                 82.8%
+  EchoBackend.Modules.Users.Infrastructure.Email.LoggingEmailSender                            0%
+  EchoBackend.Modules.Users.Infrastructure.Email.ResendEmailSender                             0%
+  EchoBackend.Modules.Users.Infrastructure.Identity.ApplicationUser                          100%
+  EchoBackend.Modules.Users.Infrastructure.Identity.ApplicationUserClaimsPrincipalFactory    100%
+  EchoBackend.Modules.Users.Infrastructure.Identity.ApplicationUserConfiguration             100%
+  EchoBackend.Modules.Users.Infrastructure.Identity.EmailVerificationOptions                 100%
+  EchoBackend.Modules.Users.Infrastructure.Identity.IdentityService                         94.1%
+  EchoBackend.Modules.Users.Infrastructure.Identity.RoleConfiguration                        100%
+  EchoBackend.Modules.Users.Infrastructure.Persistence.UsersDbContext                        100%
+  EchoBackend.Modules.Users.UsersModule                                                     94.8%
+
+EchoBackend.Shared                                                                           100%
+  EchoBackend.Shared.ClaimsPrincipalExtensions                                               100%
