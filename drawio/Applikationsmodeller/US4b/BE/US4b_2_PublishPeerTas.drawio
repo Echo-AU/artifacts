@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="c-be-2" name="1 - konceptuelt sekvens">
-        <mxGraphModel dx="1208" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="3137" dy="2183" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -458,12 +458,12 @@
         </mxGraphModel>
     </diagram>
     <diagram id="be-publish-p2" name="2 - klasser">
-        <mxGraphModel dx="1569" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="943" dy="656" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="c2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=330;height=20;align=left;" value="&lt;b&gt;cd US-4b.2-S: &lt;/b&gt;Publish PeerTask" vertex="1">
-                    <mxGeometry height="500" width="790" x="20" y="40" as="geometry"/>
+                    <mxGeometry height="440" width="790" x="20" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;GetMyTasksEndpoint&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="235" x="40" y="85" as="geometry"/>
@@ -473,9 +473,6 @@
                 </mxCell>
                 <mxCell id="c5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;UpdateTaskStatusEndpoint&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="235" x="550" y="85" as="geometry"/>
-                </mxCell>
-                <mxCell id="c6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskOutcomeResults&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="235" x="40" y="470" as="geometry"/>
                 </mxCell>
                 <mxCell id="c7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;GetMyTasks.Handler&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="235" x="40" y="165" as="geometry"/>
@@ -517,7 +514,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="be-publish-p3" name="3 - sekvens m. klasser">
-        <mxGraphModel dx="3020" dy="2260" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1359" dy="946" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -921,13 +918,14 @@
                         <mxPoint x="2265" y="2330" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c74" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=-0.001;entryY=0.358;entryDx=0;entryDy=0;entryPerimeter=0;" target="jyBymjCDE8Z0loUQhn1S-27" value="HoldEscrowAsync(taskId, postedBy, RewardAmount × MaxParticipants, ct)">
-                    <mxGeometry relative="1" as="geometry">
+                <mxCell id="c74" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=-0.001;entryY=0.358;entryDx=0;entryDy=0;entryPerimeter=0;" target="jyBymjCDE8Z0loUQhn1S-27" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;HandleAsync(HoldEscrowCommand(&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;taskId, posterId, kroner))&lt;/span&gt;">
+                    <mxGeometry relative="1" x="-0.0018" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="2265" y="2370" as="sourcePoint"/>
                         <mxPoint x="2775" y="2370" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c107" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.008;exitY=0.955;exitDx=0;exitDy=0;exitPerimeter=0;" value="EscrowHoldOutcome.Held">
+                <mxCell id="c107" edge="1" parent="1" source="jyBymjCDE8Z0loUQhn1S-27" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=0.001;exitY=0.978;exitDx=0;exitDy=0;exitPerimeter=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;HoldEscrowOutcome.Held&lt;/span&gt;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="2678.08" y="2399.7499999999995" as="sourcePoint"/>
                         <mxPoint x="2265" y="2399.7499999999995" as="targetPoint"/>
@@ -966,14 +964,11 @@
                 <mxCell id="c113" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1">
                     <mxGeometry height="50" width="2150" x="400" y="2559" as="geometry"/>
                 </mxCell>
-                <mxCell id="c151" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;Sekvensdiagram m. klasser (Server CPU)&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="50" width="1200" x="60" y="30" as="geometry"/>
-                </mxCell>
                 <mxCell id="c152" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]:&lt;/b&gt; Systemet er startet, Peer er logget ind og har oprettet en Task (DRAFT)&lt;/font&gt;" vertex="1">
                     <mxGeometry height="36" width="1400" x="60" y="87" as="geometry"/>
                 </mxCell>
-                <mxCell id="c153" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b&gt;sd US-4b.2:&lt;/b&gt; Publish PeerTask" vertex="1">
-                    <mxGeometry height="2500" width="2880" x="60" y="140" as="geometry"/>
+                <mxCell id="c153" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b&gt;sd US-4b.2-S:&lt;/b&gt; Publish PeerTask" vertex="1">
+                    <mxGeometry height="2500" width="2840" x="60" y="140" as="geometry"/>
                 </mxCell>
                 <mxCell id="v1IabS7Q44foezpCraEP-1" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
                     <mxGeometry relative="1" as="geometry">
@@ -1123,10 +1118,10 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="jyBymjCDE8Z0loUQhn1S-27" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="2680" y="2351" as="geometry"/>
+                    <mxGeometry height="50" width="210" x="2660" y="2351" as="geometry"/>
                 </mxCell>
-                <mxCell id="jyBymjCDE8Z0loUQhn1S-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;Renes Payment stuff&lt;/b&gt;" vertex="1">
-                    <mxGeometry height="20" width="150" x="2725" y="2370" as="geometry"/>
+                <mxCell id="jyBymjCDE8Z0loUQhn1S-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(98, 104, 128, 0.5) rgb(48, 52, 70); font-size: 11px; white-space: nowrap;&quot;&gt;&amp;nbsp;se sd US-10.2&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="20" width="150" x="2710" y="2366" as="geometry"/>
                 </mxCell>
                 <mxCell id="jyBymjCDE8Z0loUQhn1S-30" edge="1" parent="1" source="c141" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0;entryY=0.419;entryDx=0;entryDy=0;entryPerimeter=0;" target="c113" value="GET /tasks/{id}">
                     <mxGeometry relative="1" as="geometry">

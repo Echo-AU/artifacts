@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="c-be-us7a" name="1 - konceptuelt sekvens">
-        <mxGraphModel dx="1569" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="7767" dy="5405" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1044,7 +1044,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="be-us7a-p2" name="2 - klasser">
-        <mxGraphModel dx="1569" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1631" dy="1135" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1103,7 +1103,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="be-us7a-p3" name="3 - sekvens m. klasser">
-        <mxGraphModel dx="3269" dy="1883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1359" dy="946" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1842,9 +1842,6 @@
                         <mxPoint x="2215" y="4240" as="sourcePoint"/>
                         <mxPoint x="135" y="4240" as="targetPoint"/>
                     </mxGeometry>
-                </mxCell>
-                <mxCell id="c182" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;Sekvensdiagram m. klasser (Server CPU)&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="50" width="1200" x="20" y="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="c183" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]: &lt;/b&gt;Systemet er startet, Organization eller Peer (Poster) er logget ind og har oprettet en OPEN Task, som Peers har ansøgt til&lt;/font&gt;" vertex="1">
                     <mxGeometry height="36" width="1800" x="20" y="70" as="geometry"/>

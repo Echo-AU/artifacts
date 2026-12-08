@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="c-be-us8" name="1 - konceptuelt sekvens">
-        <mxGraphModel dx="2268" dy="1310" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="3978" dy="2768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -567,12 +567,12 @@
         </mxGraphModel>
     </diagram>
     <diagram id="be-us8-p2" name="2 - klasser">
-        <mxGraphModel dx="1565" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1359" dy="946" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="c2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=330;height=20;align=left;" value="&lt;b&gt;cd US-8-S: &lt;/b&gt;Rate Contributors og afslut Task" vertex="1">
-                    <mxGeometry height="590" width="1060" x="20" y="40" as="geometry"/>
+                    <mxGeometry height="440" width="1060" x="20" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Boundary&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;SubmitRatingEndpoint&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="240" x="40" y="85" as="geometry"/>
@@ -611,52 +611,28 @@
                     <mxGeometry height="50" width="240" x="560" y="325" as="geometry"/>
                 </mxCell>
                 <mxCell id="c18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskApplication&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="820" y="325" as="geometry"/>
+                    <mxGeometry height="50" width="240" x="820" y="235" as="geometry"/>
                 </mxCell>
                 <mxCell id="c19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;Rating&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="300" y="400" as="geometry"/>
+                    <mxGeometry height="50" width="240" x="40" y="400" as="geometry"/>
                 </mxCell>
                 <mxCell id="c20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;OrganizationTask&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="240" x="40" y="320" as="geometry"/>
                 </mxCell>
                 <mxCell id="c21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;PeerTask&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="40" y="400" as="geometry"/>
-                </mxCell>
-                <mxCell id="c23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Enum&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;RatingOutcome&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="820" y="240" as="geometry"/>
+                    <mxGeometry height="50" width="240" x="820" y="325" as="geometry"/>
                 </mxCell>
                 <mxCell id="c24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Enum&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskOutcome&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="240" x="820" y="85" as="geometry"/>
                 </mxCell>
-                <mxCell id="c25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;IPayments (Contracts)&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="40" y="485" as="geometry"/>
-                </mxCell>
-                <mxCell id="c26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;PaymentsService&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="300" y="485" as="geometry"/>
-                </mxCell>
-                <mxCell id="c27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ILedger&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="560" y="485" as="geometry"/>
-                </mxCell>
-                <mxCell id="c28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;LedgerService&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="820" y="485" as="geometry"/>
-                </mxCell>
-                <mxCell id="c29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;UnitOfWork&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;PaymentsDbContext&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="40" y="565" as="geometry"/>
-                </mxCell>
-                <mxCell id="c30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;Account&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="300" y="565" as="geometry"/>
-                </mxCell>
-                <mxCell id="c31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;Transaction&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="560" y="565" as="geometry"/>
-                </mxCell>
-                <mxCell id="c32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;LedgerEntry&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="240" x="820" y="565" as="geometry"/>
+                <mxCell id="c25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;IPayments&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="400" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="be-us8-p3" name="3 - sekvens m. klasser">
-        <mxGraphModel dx="3260" dy="1883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="784" dy="546" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -687,7 +663,7 @@
                 <mxCell id="c134" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=50;" value="&amp;lt;&amp;lt;UnitOfWork&amp;gt;&amp;gt;&lt;br&gt;: TasksDbContext" vertex="1">
                     <mxGeometry height="3415" width="200" x="2160" y="185" as="geometry"/>
                 </mxCell>
-                <mxCell id="c135" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=62;fillColor=#d5e8d4;strokeColor=#82b366;" value="&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;br&gt;: PaymentsService&lt;br&gt;(via IPayments)" vertex="1">
+                <mxCell id="c135" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fontSize=11;size=62;fillColor=#d5e8d4;strokeColor=#82b366;" value="&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;br&gt;: IPayments" vertex="1">
                     <mxGeometry height="3415" width="220" x="2410" y="185" as="geometry"/>
                 </mxCell>
                 <mxCell id="c138" parent="1" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
@@ -896,13 +872,13 @@
                         <mxPoint x="1225" y="1419" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c43" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0;entryY=0.379;entryDx=0;entryDy=0;entryPerimeter=0;" target="fjSK0vcFJkD_BqBhwtnN-20" value="RewardContributionAsync(contributionId, contributorId, RewardPointsPerContributor, ct)">
+                <mxCell id="c43" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0;entryY=0.379;entryDx=0;entryDy=0;entryPerimeter=0;" target="fjSK0vcFJkD_BqBhwtnN-20" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;HandleAsync(RewardContributionCommand(&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;contributionId, contributorId,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;organizationTask.RewardPointsPerContributor))&lt;/span&gt;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1225" y="1530" as="sourcePoint"/>
                         <mxPoint x="2515" y="1530" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c48" edge="1" parent="1" source="fjSK0vcFJkD_BqBhwtnN-20" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.002;exitY=0.97;exitDx=0;exitDy=0;exitPerimeter=0;" target="c142" value="void">
+                <mxCell id="c48" edge="1" parent="1" source="fjSK0vcFJkD_BqBhwtnN-20" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.002;exitY=0.97;exitDx=0;exitDy=0;exitPerimeter=0;" target="c142" value="Ok">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="2515" y="1570" as="sourcePoint"/>
                         <mxPoint x="1225" y="1570" as="targetPoint"/>
@@ -1213,9 +1189,6 @@
                         <mxPoint x="175" y="3530" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c156" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;Sekvensdiagram m. klasser (Server CPU)&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="50" width="1200" x="60" y="20" as="geometry"/>
-                </mxCell>
                 <mxCell id="c157" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]: &lt;/b&gt;Systemet er startet, Poster (Organization eller Peer) er logget ind og står på Task details for en IN_PROGRESS Task, hvor Contributors endnu ikke er bedømt&lt;/font&gt;" vertex="1">
                     <mxGeometry height="36" width="1800" x="60" y="78" as="geometry"/>
                 </mxCell>
@@ -1324,7 +1297,7 @@
                 <mxCell id="fjSK0vcFJkD_BqBhwtnN-20" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1">
                     <mxGeometry height="50" width="340" x="2310" y="1511" as="geometry"/>
                 </mxCell>
-                <mxCell id="fjSK0vcFJkD_BqBhwtnN-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center;&quot;&gt;Overfør KK til konto – se sd US-Rene&lt;/span&gt;]&lt;/b&gt;" vertex="1">
+                <mxCell id="fjSK0vcFJkD_BqBhwtnN-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&lt;b&gt;se sd US-09.2&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="20" width="280" x="2360" y="1526" as="geometry"/>
                 </mxCell>
                 <mxCell id="fjSK0vcFJkD_BqBhwtnN-24" edge="1" parent="1" source="c49" style="endArrow=none;dashed=1;html=1;exitX=0;exitY=0.443;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.435;entryDx=0;entryDy=0;entryPerimeter=0;" target="c49" value="">
@@ -1333,14 +1306,15 @@
                         <mxPoint x="1370" y="1555" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="fjSK0vcFJkD_BqBhwtnN-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0;entryY=0.379;entryDx=0;entryDy=0;entryPerimeter=0;" target="fjSK0vcFJkD_BqBhwtnN-27" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;ReleaseEscrowAsync(contributionId, contributorId, RewardAmount, ct)&lt;/span&gt;">
+                <mxCell id="fjSK0vcFJkD_BqBhwtnN-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;elbow=vertical;curved=0;rounded=0;endArrow=block;endSize=6;endFill=1;fontSize=11;labelBackgroundColor=default;entryX=0;entryY=0.379;entryDx=0;entryDy=0;entryPerimeter=0;" target="fjSK0vcFJkD_BqBhwtnN-27" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;HandleAsync(ReleaseEscrowCommand(&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;contributionId, contributorId,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;peerTask.RewardAmount))&lt;/span&gt;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1225" y="1719" as="sourcePoint"/>
                         <mxPoint x="2515" y="1719" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="fjSK0vcFJkD_BqBhwtnN-26" edge="1" parent="1" source="fjSK0vcFJkD_BqBhwtnN-27" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.002;exitY=0.97;exitDx=0;exitDy=0;exitPerimeter=0;" value="void">
-                    <mxGeometry relative="1" as="geometry">
+                <mxCell id="fjSK0vcFJkD_BqBhwtnN-26" edge="1" parent="1" source="fjSK0vcFJkD_BqBhwtnN-27" style="html=1;verticalAlign=bottom;elbow=vertical;rounded=0;endArrow=open;endFill=0;dashed=1;fontSize=11;labelBackgroundColor=default;exitX=-0.002;exitY=0.97;exitDx=0;exitDy=0;exitPerimeter=0;" value="Ok">
+                    <mxGeometry relative="1" x="-0.0003" as="geometry">
+                        <mxPoint as="offset"/>
                         <mxPoint x="2515" y="1759" as="sourcePoint"/>
                         <mxPoint x="1225" y="1749" as="targetPoint"/>
                     </mxGeometry>
@@ -1348,7 +1322,7 @@
                 <mxCell id="fjSK0vcFJkD_BqBhwtnN-27" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=default;width=50;height=19;" value="&lt;b&gt;ref&lt;/b&gt;" vertex="1">
                     <mxGeometry height="50" width="340" x="2310" y="1700" as="geometry"/>
                 </mxCell>
-                <mxCell id="fjSK0vcFJkD_BqBhwtnN-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center;&quot;&gt;Overfør DKK til konto – se sd US-Rene&lt;/span&gt;]&lt;/b&gt;" vertex="1">
+                <mxCell id="fjSK0vcFJkD_BqBhwtnN-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(98, 104, 128, 0.5) rgb(48, 52, 70); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;se sd US-10.3&lt;/b&gt;" vertex="1">
                     <mxGeometry height="20" width="280" x="2360" y="1715" as="geometry"/>
                 </mxCell>
                 <mxCell id="fjSK0vcFJkD_BqBhwtnN-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[DbUpdateException: unik Rating.ContributionId overtrådt]&lt;/b&gt;" vertex="1">

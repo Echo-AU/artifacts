@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="sys-6" name="systemsekvensdiagram">
-        <mxGraphModel dx="1308" dy="753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="2764" dy="1924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -178,9 +178,6 @@
                 </mxCell>
                 <mxCell id="c59" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]:&lt;/b&gt; Systemet er startet, Peer er logget ind og står på Task details for en Task, Peeren har ansøgt til (Application er PENDING eller ACCEPTED)&lt;/font&gt;" vertex="1">
                     <mxGeometry height="36" width="1800" x="10" y="150" as="geometry"/>
-                </mxCell>
-                <mxCell id="c60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;User Story&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Som Contributor (Peer) skal jeg kunne trække min ansøgning tilbage, hvis jeg ikke længere ønsker at deltage.&lt;/font&gt;&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="120" width="520" x="10" y="10" as="geometry"/>
                 </mxCell>
                 <mxCell id="Mo3PQe2qxOptGz1vjq0D-1" edge="1" parent="1" style="verticalAlign=bottom;edgeStyle=orthogonalEdgeStyle;elbow=vertical;rounded=0;endArrow=block;endFill=1;" value="">
                     <mxGeometry relative="1" as="geometry">

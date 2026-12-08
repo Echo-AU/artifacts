@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="c-be-us5" name="1 - konceptuelt sekvens">
-        <mxGraphModel dx="1208" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="4408" dy="3068" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -689,7 +689,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="be-us5-p2" name="2 - klasser">
-        <mxGraphModel dx="1208" dy="904" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1133" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -724,7 +724,7 @@
                     <mxGeometry height="50" width="230" x="290" y="230" as="geometry"/>
                 </mxCell>
                 <mxCell id="c15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskApplicationService&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="230" x="790" y="230" as="geometry"/>
+                    <mxGeometry height="50" width="230" x="790" y="160" as="geometry"/>
                 </mxCell>
                 <mxCell id="c16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ITaskApplicationService&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="230" x="40" y="230" as="geometry"/>
@@ -738,9 +738,6 @@
                 <mxCell id="c19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskApplication&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="230" x="540" y="300" as="geometry"/>
                 </mxCell>
-                <mxCell id="c20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;Contribution&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="230" x="20" y="640" as="geometry"/>
-                </mxCell>
                 <mxCell id="c21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;OrganizationTask&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="230" x="40" y="370" as="geometry"/>
                 </mxCell>
@@ -750,17 +747,11 @@
                 <mxCell id="c23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;TaskCategory&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="230" x="540" y="370" as="geometry"/>
                 </mxCell>
-                <mxCell id="c31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Enum&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ApplicationOutcome&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="230" x="790" y="165" as="geometry"/>
-                </mxCell>
-                <mxCell id="c32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Enum&amp;gt;&amp;gt;&lt;/i&gt;&lt;/span&gt;&lt;div&gt;ApplicationStatus&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="50" width="230" x="790" y="300" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="be-us5-p3" name="3 - sekvens m. klasser">
-        <mxGraphModel dx="2274" dy="1310" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1359" dy="946" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1207,11 +1198,8 @@
                         <mxPoint x="175" y="2800" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c119" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;Sekvensdiagram m. klasser (Server CPU)&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="50" width="1200" x="40" y="20" as="geometry"/>
-                </mxCell>
-                <mxCell id="c120" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;[PRE]: Systemet er startet, Peer er logget ind&lt;/font&gt;" vertex="1">
-                    <mxGeometry height="36" width="1400" x="40" y="78" as="geometry"/>
+                <mxCell id="c120" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]: &lt;/b&gt;Systemet er startet, Peer er logget ind&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="1400" x="60" y="90" as="geometry"/>
                 </mxCell>
                 <mxCell id="c121" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=240;height=30;" value="&lt;b&gt;sd US-5-S:&lt;/b&gt; Ansøg til Task" vertex="1">
                     <mxGeometry height="2700" width="2840" x="60" y="140" as="geometry"/>

@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="sys-8" name="systemsekvensdiagram">
-        <mxGraphModel dx="1094" dy="615" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="4078" dy="2838" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -292,9 +292,6 @@
                 </mxCell>
                 <mxCell id="c94" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;[PRE]: &lt;/b&gt;Systemet er startet, Poster (Organization eller Peer) er logget ind og står på Task details for en IN_PROGRESS Task, hvor Contributors endnu ikke er bedømt&lt;/font&gt;" vertex="1">
                     <mxGeometry height="36" width="1800" x="10" y="166" as="geometry"/>
-                </mxCell>
-                <mxCell id="c95" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;User Story&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Som Poster (Organization eller Peer) skal jeg kunne bedømme de Contributors, der har hjulpet, når jeg afslutter en Task.&lt;/font&gt;&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="120" width="560" x="10" y="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="HYL8MgSu2x0NUsRCVkbM-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;b style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(30, 30, 30); font-size: 11px; text-align: left; white-space: nowrap;&quot;&gt;[FOR ubedømt_contributor i list_of_contributors (Contribution er IN_PROGRESS)]&lt;/b&gt;" vertex="1">
                     <mxGeometry height="20" width="442" x="90" y="429" as="geometry"/>
