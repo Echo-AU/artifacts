@@ -54,10 +54,7 @@ Indeholder:
 * Design.pdf [x]
 * ER.drawio [x]
 
-## Bilag H - Implementering []
-* guide.pdf (visning af drawio filer) [x]
-* Design.pdf [x]
-* ER.drawio [x]
+## Bilag H - Implementering [x]
 
 
 ## Bilag I - Test.pdf [-](mangler accepttest + coverage)
