@@ -58,5 +58,5 @@ Indeholder:
 * Test.pdf
     * Modultest [x]
     * Integrationstest [x]
-    * Accepttest
-* Coverage.html
+    * Accepttest [x]
+* Coverage.html [x]
