@@ -49,10 +49,10 @@ Indeholder:
     * Systemsekvensdiagrammer
     * Applikationsmodeller
 
-## Bilag G - Design [-](opdateret ER + Design.pdf)
+## Bilag G - Design [x]
 * guide.pdf (visning af drawio filer) [x]
-* Design.pdf
-* ER.drawio
+* Design.pdf [x]
+* ER.drawio [x]
 
 ## Bilag H - Test.pdf [-](mangler accepttest + coverage)
 * Test.pdf
