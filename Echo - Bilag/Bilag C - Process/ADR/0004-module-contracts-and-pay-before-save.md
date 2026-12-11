@@ -1,0 +1,16 @@
+# Modules call each other through a contracts project, and pay before they save
+
+ADR 0003 left open how one module asks another to change something, as Tasks must when a Contribution is approved and its Contributor is to be rewarded. We chose direct, in-process calls through a small contracts project per module, over an outbox that a background process empties. Payments gets `EchoBackend.Modules.Payments.Contracts`, which holds only what other modules may call and references nothing: one small interface per real-world event (`IRewardContribution`, `IHoldEscrow`, `IReleaseEscrow`, `IRefundEscrow`, `IRedeemReward`), each with a command record such as `RewardContributionCommand(contributionId, …)`. A caller references the contracts project and never the module itself, and a handler in Payments implements each interface. Payments chooses the accounts, the transaction type and the idempotency key itself, so a caller cannot get them wrong.
+
+A call and the caller's own save are two commits in two schemas, so they cannot be atomic. The caller therefore does it in this order: check everything that could still refuse the change, call Payments, then save its own change. If the payment fails, nothing is saved and the request fails. If the save fails after the payment, the caller can try again: Payments derives the idempotency key from the event (`task-reward:<contributionId>`), so the second call finds the transfer already made and does not pay twice. The opposite order would lose money: once the Contribution is saved as rated, a retry is refused, and the reward would never be paid.
+
+We chose this over an outbox because it is cheaper to build and to test, and in a monolith the two modules share one process and one database, so one of them cannot be down while the other is up. The outbox remains the way to go if a payment must be guaranteed without anyone retrying, or if the modules are split into services.
+
+## Consequences
+
+- ADR 0003's "a module never depends on another module" now reads: a module never depends on another module's project, only on its contracts project. Contracts hold interfaces and plain values, never behaviour, and never the module's domain types; `EchoBackend.Shared` stays for what every module shares (`Roles`, `Asset`).
+- What the order cannot prevent: if the payment succeeds, the caller's save fails, and the request is never retried, the money has moved for a change that was not saved. It is rare and visible in the ledger, and is corrected with a compensating transfer.
+- Every method on a contract must be idempotent on the event it names, as the order depends on it.
+- A User's account in Payments is opened by the first transfer that reaches it, in the same commit, so no other module needs to know accounts exist (todo.md 1.2).
+- Splitting into services later means implementing the same interfaces with an HTTP client; callers do not change.
+- One interface per event, rather than one interface with a method per event, so a caller depends only on the events it uses, and each event has its own handler: a use-case controller in Boundary–Control–Entity terms, like the handlers in Tasks and Users. A new event, such as redeeming a Reward, is a new interface and handler, and existing callers do not change.

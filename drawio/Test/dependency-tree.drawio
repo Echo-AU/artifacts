@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="35IqyqvM6O6qeBwpE5ke" name="Users">
-        <mxGraphModel dx="736" dy="565" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1015" dy="779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="iJV-n1NaoWZqPIstCZxl-0"/>
                 <mxCell id="iJV-n1NaoWZqPIstCZxl-1" parent="iJV-n1NaoWZqPIstCZxl-0"/>
@@ -38,7 +38,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="w7_NKrTxyLgJF6-zIwRs" name="Opgaver">
-        <mxGraphModel dx="1766" dy="1356" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="981" dy="753" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="KQ3fZgUQ02LnyxOuq6on-0"/>
                 <mxCell id="KQ3fZgUQ02LnyxOuq6on-1" parent="KQ3fZgUQ02LnyxOuq6on-0"/>
@@ -57,7 +57,7 @@
                 <mxCell id="bee9tikpeay-iXsU6FoQ-13" parent="KQ3fZgUQ02LnyxOuq6on-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Endpoints&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;TaskCategoryEndpoints" vertex="1">
                     <mxGeometry height="60" width="150" x="474" y="300" as="geometry"/>
                 </mxCell>
-                <mxCell id="bee9tikpeay-iXsU6FoQ-14" parent="KQ3fZgUQ02LnyxOuq6on-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Handler&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;TaskCategory handlers&lt;br&gt;&lt;font style=&quot;font-size:9px&quot; color=&quot;#666666&quot;&gt;Create · Delete · GetAll&lt;/font&gt;" vertex="1">
+                <mxCell id="bee9tikpeay-iXsU6FoQ-14" parent="KQ3fZgUQ02LnyxOuq6on-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Handler&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;TaskCategory handlers&lt;br&gt;&lt;font style=&quot;font-size: 9px;&quot; color=&quot;#666666&quot;&gt;GetAll&lt;/font&gt;" vertex="1">
                     <mxGeometry height="60" width="150" x="474" y="390" as="geometry"/>
                 </mxCell>
                 <mxCell id="bee9tikpeay-iXsU6FoQ-15" parent="KQ3fZgUQ02LnyxOuq6on-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;TaskCategoryService" vertex="1">
@@ -185,7 +185,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="lrQgpgqfjHQv8vRQfgtc" name="Betalinger">
-        <mxGraphModel dx="816" dy="1279" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="268" dy="858" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="nuFxng3lxnvx5g50JAVc-0"/>
                 <mxCell id="nuFxng3lxnvx5g50JAVc-1" parent="nuFxng3lxnvx5g50JAVc-0"/>
@@ -319,7 +319,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="AgcSyY8IRNQZ-bJdWt5w" name="Belønninger">
-        <mxGraphModel dx="-203" dy="1149" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="-799" dy="692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="q5UaIJ-A5CcruNakfqml-0"/>
                 <mxCell id="q5UaIJ-A5CcruNakfqml-1" parent="q5UaIJ-A5CcruNakfqml-0"/>
@@ -350,7 +350,7 @@
                 <mxCell id="WnKezTo3BPuhb-VgGJha-73" parent="q5UaIJ-A5CcruNakfqml-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Endpoints&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;RewardCategoryEndpoints" vertex="1">
                     <mxGeometry height="60" width="150" x="1898" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="WnKezTo3BPuhb-VgGJha-74" parent="q5UaIJ-A5CcruNakfqml-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Handler&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;RewardCategory handlers&lt;br&gt;&lt;font style=&quot;font-size:9px&quot; color=&quot;#666666&quot;&gt;Create · Delete · GetAll&lt;/font&gt;" vertex="1">
+                <mxCell id="WnKezTo3BPuhb-VgGJha-74" parent="q5UaIJ-A5CcruNakfqml-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Handler&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;RewardCategory handlers&lt;br&gt;&lt;font style=&quot;font-size: 9px;&quot; color=&quot;#666666&quot;&gt;GetAll&lt;/font&gt;" vertex="1">
                     <mxGeometry height="60" width="150" x="1898" y="170" as="geometry"/>
                 </mxCell>
                 <mxCell id="WnKezTo3BPuhb-VgGJha-75" parent="q5UaIJ-A5CcruNakfqml-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#000000;fontSize=11;" value="&lt;i&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;RewardCategoryService" vertex="1">

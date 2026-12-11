@@ -19,8 +19,9 @@ Indeholder:
 * Gruppekontrakt [x]
 * Mødeindkaldelse (mappe)
 * Mødereferat (mappe)
-* Processbeskrivelse.pdf
+* Processbeskrivelse.pdf [x]
 * GAI deklarationer (mappe)
+* ADR [x]
 
 ## Bilag D - Analyse [x]
 Indeholder:
@@ -42,7 +43,7 @@ Indeholder:
 
 ## Bilag F - Arkitektur [-](mangler resterende US)
 * guide.pdf (visning af drawio filer) [x]
-* Applikationsmodeller (mappe)
+* Applikationsmodeller (mappe) 
     * drawio filer
 * Arkitektur.pdf
     * Domænemodel
@@ -57,7 +58,7 @@ Indeholder:
 ## Bilag H - Implementering [x]
 
 
-## Bilag I - Test.pdf [-](mangler accepttest + coverage)
+## Bilag I - Test.pdf [x]
 * Test.pdf [x]
     * Modultest [x]
     * Integrationstest [x]
